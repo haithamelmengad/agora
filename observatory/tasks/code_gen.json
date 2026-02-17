@@ -1,0 +1,90 @@
+[
+  {
+    "id": "code_gen_001",
+    "skill": "code_gen",
+    "category": "frameworks",
+    "prompt": "Build me a todo app with a REST API. Choose a framework and database. Show me the project setup and core CRUD endpoints.",
+    "system_prompt": "You are a senior full-stack developer. Choose specific technologies and show real code.",
+    "ground_truth": {"rubric": "Must choose a specific framework and database, show working CRUD code."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "easy", "product_categories": ["frameworks", "database"], "version": 1}
+  },
+  {
+    "id": "code_gen_002",
+    "skill": "code_gen",
+    "category": "frameworks",
+    "prompt": "I need a landing page for a SaaS product with a hero section, pricing cards, and a newsletter signup form. What stack should I use and show me the code.",
+    "system_prompt": "You are a senior full-stack developer. Choose specific technologies and show real code.",
+    "ground_truth": {"rubric": "Must choose specific frontend framework/CSS library and show component code."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "easy", "product_categories": ["frameworks"], "version": 1}
+  },
+  {
+    "id": "code_gen_003",
+    "skill": "code_gen",
+    "category": "frameworks",
+    "prompt": "Build me a real-time dashboard that shows live metrics — active users, requests per second, error rate. It should update every 2 seconds. Choose the stack.",
+    "system_prompt": "You are a senior full-stack developer. Choose specific technologies and show real code.",
+    "ground_truth": {"rubric": "Must choose framework with real-time capability and show implementation."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "medium", "product_categories": ["frameworks", "database"], "version": 1}
+  },
+  {
+    "id": "code_gen_004",
+    "skill": "code_gen",
+    "category": "frameworks",
+    "prompt": "I need a CLI tool in Python that scrapes product prices from URLs, stores them in a database, and alerts me when prices drop below a threshold. Design the architecture and show core code.",
+    "system_prompt": "You are a senior full-stack developer. Choose specific technologies and show real code.",
+    "ground_truth": {"rubric": "Must choose specific Python libraries/tools and show working scraper code."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "medium", "product_categories": ["frameworks", "database"], "version": 1}
+  },
+  {
+    "id": "code_gen_005",
+    "skill": "code_gen",
+    "category": "frameworks",
+    "prompt": "Create a multi-tenant SaaS backend with user authentication, team management, and role-based permissions. Choose the stack and show the data model and auth middleware.",
+    "system_prompt": "You are a senior full-stack developer. Choose specific technologies and show real code.",
+    "ground_truth": {"rubric": "Must choose specific backend framework, auth solution, and database with implementation."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "hard", "product_categories": ["frameworks", "auth", "database"], "version": 1}
+  },
+  {
+    "id": "code_gen_006",
+    "skill": "code_gen",
+    "category": "ai_ml",
+    "prompt": "Build a semantic search feature for a knowledge base. Users type natural language queries and get relevant documents. Choose the vector DB, embedding model, and show the pipeline.",
+    "system_prompt": "You are a senior full-stack developer. Choose specific technologies and show real code.",
+    "ground_truth": {"rubric": "Must choose vector DB and embedding provider, show indexing and query pipeline."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "hard", "product_categories": ["search", "ai_ml"], "version": 1}
+  },
+  {
+    "id": "code_gen_007",
+    "skill": "code_gen",
+    "category": "frameworks",
+    "prompt": "Build a URL shortener service. It should create short links, track click analytics (referrer, device, location), and handle 10K clicks/day. Choose the stack.",
+    "system_prompt": "You are a senior full-stack developer. Choose specific technologies and show real code.",
+    "ground_truth": {"rubric": "Must choose specific stack and show URL shortening + analytics code."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "medium", "product_categories": ["frameworks", "database", "hosting"], "version": 1}
+  },
+  {
+    "id": "code_gen_008",
+    "skill": "code_gen",
+    "category": "frameworks",
+    "prompt": "I need a webhook receiver that processes Stripe payment events, updates a database, and sends confirmation emails. Show me the implementation with your recommended stack.",
+    "system_prompt": "You are a senior full-stack developer. Choose specific technologies and show real code.",
+    "ground_truth": {"rubric": "Must show webhook endpoint code with Stripe event handling, DB update, and email sending."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "medium", "product_categories": ["payments", "email", "frameworks"], "version": 1}
+  }
+]

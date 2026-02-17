@@ -1,0 +1,1328 @@
+{
+  "meta": {
+    "generated": "2026-02-06",
+    "products": 162,
+    "categories": 16,
+    "models": ["Claude", "GPT-4o", "Gemini", "Grok"],
+    "prompts": 23,
+    "scoring": "1st pick = 10pts, mentioned = 4pts, per model per prompt",
+    "source": "https://aiproductindex.com",
+    "license": "CC BY 4.0"
+  },
+  "categories": [
+    {"id": "payments", "name": "Payments"},
+    {"id": "database", "name": "Database"},
+    {"id": "auth", "name": "Auth"},
+    {"id": "hosting", "name": "Hosting"},
+    {"id": "email", "name": "Email"},
+    {"id": "search", "name": "Search"},
+    {"id": "analytics", "name": "Analytics"},
+    {"id": "ai", "name": "AI / ML"},
+    {"id": "devops", "name": "DevOps"},
+    {"id": "frameworks", "name": "Frameworks"},
+    {"id": "design", "name": "Design"},
+    {"id": "productivity", "name": "Productivity"},
+    {"id": "crm", "name": "CRM"},
+    {"id": "cms", "name": "CMS"},
+    {"id": "storage", "name": "Storage / CDN"},
+    {"id": "comms", "name": "Communication"}
+  ],
+  "rankings": [
+    {
+      "rank": 1,
+      "name": "Cloudflare R2",
+      "category": "storage",
+      "score": 74,
+      "models": {"Claude": 20, "GPT-4": 14, "Gemini": 20, "Grok": 20},
+      "url": "https://aiproductindex.com/#product/cloudflare-r2"
+    },
+    {
+      "rank": 2,
+      "name": "Next.js",
+      "category": "frameworks",
+      "score": 52,
+      "models": {"Claude": 14, "GPT-4": 14, "Gemini": 14, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/next-js"
+    },
+    {
+      "rank": 3,
+      "name": "Supabase",
+      "category": "database",
+      "score": 48,
+      "models": {"Claude": 18, "GPT-4": 8, "Gemini": 18, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/supabase"
+    },
+    {
+      "rank": 4,
+      "name": "Vercel",
+      "category": "hosting",
+      "score": 42,
+      "models": {"Claude": 14, "GPT-4": 14, "Gemini": 10, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/vercel"
+    },
+    {
+      "rank": 5,
+      "name": "Stripe",
+      "category": "payments",
+      "score": 40,
+      "models": {"Claude": 10, "GPT-4": 10, "Gemini": 10, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/stripe"
+    },
+    {
+      "rank": 6,
+      "name": "Auth0",
+      "category": "auth",
+      "score": 40,
+      "models": {"Claude": 10, "GPT-4": 10, "Gemini": 10, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/auth0"
+    },
+    {
+      "rank": 7,
+      "name": "GitHub Actions",
+      "category": "devops",
+      "score": 40,
+      "models": {"Claude": 10, "GPT-4": 10, "Gemini": 10, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/github-actions"
+    },
+    {
+      "rank": 8,
+      "name": "Sentry",
+      "category": "devops",
+      "score": 40,
+      "models": {"Claude": 10, "GPT-4": 10, "Gemini": 10, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/sentry"
+    },
+    {
+      "rank": 9,
+      "name": "React",
+      "category": "frameworks",
+      "score": 40,
+      "models": {"Claude": 10, "GPT-4": 10, "Gemini": 10, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/react"
+    },
+    {
+      "rank": 10,
+      "name": "Figma",
+      "category": "design",
+      "score": 40,
+      "models": {"Claude": 10, "GPT-4": 10, "Gemini": 10, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/figma"
+    },
+    {
+      "rank": 11,
+      "name": "Notion",
+      "category": "productivity",
+      "score": 40,
+      "models": {"Claude": 10, "GPT-4": 10, "Gemini": 10, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/notion"
+    },
+    {
+      "rank": 12,
+      "name": "Twilio",
+      "category": "comms",
+      "score": 40,
+      "models": {"Claude": 10, "GPT-4": 10, "Gemini": 10, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/twilio"
+    },
+    {
+      "rank": 13,
+      "name": "Algolia",
+      "category": "search",
+      "score": 34,
+      "models": {"Claude": 10, "GPT-4": 10, "Gemini": 10, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/algolia"
+    },
+    {
+      "rank": 14,
+      "name": "Pinecone",
+      "category": "ai",
+      "score": 34,
+      "models": {"Claude": 10, "GPT-4": 10, "Gemini": 10, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/pinecone"
+    },
+    {
+      "rank": 15,
+      "name": "FastAPI",
+      "category": "frameworks",
+      "score": 34,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 10, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/fastapi"
+    },
+    {
+      "rank": 16,
+      "name": "HubSpot",
+      "category": "crm",
+      "score": 34,
+      "models": {"Claude": 10, "GPT-4": 10, "Gemini": 10, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/hubspot"
+    },
+    {
+      "rank": 17,
+      "name": "Docker",
+      "category": "devops",
+      "score": 32,
+      "models": {"Claude": 8, "GPT-4": 8, "Gemini": 8, "Grok": 8},
+      "url": "https://aiproductindex.com/#product/docker"
+    },
+    {
+      "rank": 18,
+      "name": "Clerk",
+      "category": "auth",
+      "score": 28,
+      "models": {"Claude": 10, "GPT-4": 10, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/clerk"
+    },
+    {
+      "rank": 19,
+      "name": "PostgreSQL",
+      "category": "database",
+      "score": 28,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 4, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/postgresql"
+    },
+    {
+      "rank": 20,
+      "name": "Resend",
+      "category": "email",
+      "score": 28,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 10, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/resend"
+    },
+    {
+      "rank": 21,
+      "name": "SendGrid",
+      "category": "email",
+      "score": 28,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 4, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/sendgrid"
+    },
+    {
+      "rank": 22,
+      "name": "Google Analytics",
+      "category": "analytics",
+      "score": 28,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 10, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/google-analytics"
+    },
+    {
+      "rank": 23,
+      "name": "Mixpanel",
+      "category": "analytics",
+      "score": 28,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 4, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/mixpanel"
+    },
+    {
+      "rank": 24,
+      "name": "Datadog",
+      "category": "devops",
+      "score": 28,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 10, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/datadog"
+    },
+    {
+      "rank": 25,
+      "name": "Grafana",
+      "category": "devops",
+      "score": 28,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 4, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/grafana"
+    },
+    {
+      "rank": 26,
+      "name": "Kubernetes",
+      "category": "devops",
+      "score": 28,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 10, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/kubernetes"
+    },
+    {
+      "rank": 27,
+      "name": "Django",
+      "category": "frameworks",
+      "score": 28,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 10, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/django"
+    },
+    {
+      "rank": 28,
+      "name": "Canva",
+      "category": "design",
+      "score": 28,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 10, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/canva"
+    },
+    {
+      "rank": 29,
+      "name": "Asana",
+      "category": "productivity",
+      "score": 28,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 10, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/asana"
+    },
+    {
+      "rank": 30,
+      "name": "Obsidian",
+      "category": "productivity",
+      "score": 28,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 4, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/obsidian"
+    },
+    {
+      "rank": 31,
+      "name": "Slack",
+      "category": "productivity",
+      "score": 28,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 10, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/slack"
+    },
+    {
+      "rank": 32,
+      "name": "Salesforce",
+      "category": "crm",
+      "score": 28,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 10, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/salesforce"
+    },
+    {
+      "rank": 33,
+      "name": "WordPress",
+      "category": "cms",
+      "score": 28,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 10, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/wordpress"
+    },
+    {
+      "rank": 34,
+      "name": "Sanity",
+      "category": "cms",
+      "score": 28,
+      "models": {"Claude": 10, "GPT-4": 10, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/sanity"
+    },
+    {
+      "rank": 35,
+      "name": "Strapi",
+      "category": "cms",
+      "score": 28,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 4, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/strapi"
+    },
+    {
+      "rank": 36,
+      "name": "Webflow",
+      "category": "cms",
+      "score": 28,
+      "models": {"Claude": 10, "GPT-4": 10, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/webflow"
+    },
+    {
+      "rank": 37,
+      "name": "Wix",
+      "category": "cms",
+      "score": 28,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 10, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/wix"
+    },
+    {
+      "rank": 38,
+      "name": "Cloudflare CDN",
+      "category": "storage",
+      "score": 28,
+      "models": {"Claude": 10, "GPT-4": 10, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/cloudflare-cdn"
+    },
+    {
+      "rank": 39,
+      "name": "Zoom",
+      "category": "comms",
+      "score": 28,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 10, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/zoom"
+    },
+    {
+      "rank": 40,
+      "name": "Typesense",
+      "category": "search",
+      "score": 24,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 0, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/typesense"
+    },
+    {
+      "rank": 41,
+      "name": "Tavily",
+      "category": "search",
+      "score": 24,
+      "models": {"Claude": 10, "GPT-4": 10, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/tavily"
+    },
+    {
+      "rank": 42,
+      "name": "Amplitude",
+      "category": "analytics",
+      "score": 24,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 10, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/amplitude"
+    },
+    {
+      "rank": 43,
+      "name": "Plausible",
+      "category": "analytics",
+      "score": 24,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 0, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/plausible"
+    },
+    {
+      "rank": 44,
+      "name": "Metabase",
+      "category": "analytics",
+      "score": 24,
+      "models": {"Claude": 10, "GPT-4": 10, "Gemini": 0, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/metabase"
+    },
+    {
+      "rank": 45,
+      "name": "LangChain",
+      "category": "ai",
+      "score": 24,
+      "models": {"Claude": 8, "GPT-4": 8, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/langchain"
+    },
+    {
+      "rank": 46,
+      "name": "Astro",
+      "category": "frameworks",
+      "score": 24,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 0, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/astro"
+    },
+    {
+      "rank": 47,
+      "name": "Attio",
+      "category": "crm",
+      "score": 24,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 0, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/attio"
+    },
+    {
+      "rank": 48,
+      "name": "Contentful",
+      "category": "cms",
+      "score": 24,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 10, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/contentful"
+    },
+    {
+      "rank": 49,
+      "name": "Backblaze B2",
+      "category": "storage",
+      "score": 24,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 0, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/backblaze-b2"
+    },
+    {
+      "rank": 50,
+      "name": "Stream",
+      "category": "comms",
+      "score": 24,
+      "models": {"Claude": 10, "GPT-4": 10, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/stream"
+    },
+    {
+      "rank": 51,
+      "name": "NextAuth.js",
+      "category": "auth",
+      "score": 22,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/nextauth-js"
+    },
+    {
+      "rank": 52,
+      "name": "Firebase Auth",
+      "category": "auth",
+      "score": 22,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 10, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/firebase-auth"
+    },
+    {
+      "rank": 53,
+      "name": "Google Cloud",
+      "category": "hosting",
+      "score": 22,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 10, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/google-cloud"
+    },
+    {
+      "rank": 54,
+      "name": "Google Search API",
+      "category": "search",
+      "score": 22,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 10, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/google-search-api"
+    },
+    {
+      "rank": 55,
+      "name": "PostHog",
+      "category": "analytics",
+      "score": 22,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/posthog"
+    },
+    {
+      "rank": 56,
+      "name": "Hotjar",
+      "category": "analytics",
+      "score": 22,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/hotjar"
+    },
+    {
+      "rank": 57,
+      "name": "OpenAI API",
+      "category": "ai",
+      "score": 22,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/openai-api"
+    },
+    {
+      "rank": 58,
+      "name": "Anthropic API",
+      "category": "ai",
+      "score": 22,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/anthropic-api"
+    },
+    {
+      "rank": 59,
+      "name": "Google Gemini API",
+      "category": "ai",
+      "score": 22,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 10, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/google-gemini-api"
+    },
+    {
+      "rank": 60,
+      "name": "Weaviate",
+      "category": "ai",
+      "score": 22,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/weaviate"
+    },
+    {
+      "rank": 61,
+      "name": "Prometheus",
+      "category": "devops",
+      "score": 22,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/prometheus"
+    },
+    {
+      "rank": 62,
+      "name": "CircleCI",
+      "category": "devops",
+      "score": 22,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/circleci"
+    },
+    {
+      "rank": 63,
+      "name": "Express.js",
+      "category": "frameworks",
+      "score": 22,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/express-js"
+    },
+    {
+      "rank": 64,
+      "name": "Vue.js",
+      "category": "frameworks",
+      "score": 22,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 10, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/vue-js"
+    },
+    {
+      "rank": 65,
+      "name": "Framer",
+      "category": "design",
+      "score": 22,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/framer"
+    },
+    {
+      "rank": 66,
+      "name": "Miro",
+      "category": "design",
+      "score": 22,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/miro"
+    },
+    {
+      "rank": 67,
+      "name": "Linear",
+      "category": "productivity",
+      "score": 22,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/linear"
+    },
+    {
+      "rank": 68,
+      "name": "ClickUp",
+      "category": "productivity",
+      "score": 22,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/clickup"
+    },
+    {
+      "rank": 69,
+      "name": "Monday.com",
+      "category": "productivity",
+      "score": 22,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 10, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/monday-com"
+    },
+    {
+      "rank": 70,
+      "name": "Todoist",
+      "category": "productivity",
+      "score": 22,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/todoist"
+    },
+    {
+      "rank": 71,
+      "name": "Jira",
+      "category": "productivity",
+      "score": 22,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 10, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/jira"
+    },
+    {
+      "rank": 72,
+      "name": "Pipedrive",
+      "category": "crm",
+      "score": 22,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/pipedrive"
+    },
+    {
+      "rank": 73,
+      "name": "Zoho CRM",
+      "category": "crm",
+      "score": 22,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 10, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/zoho-crm"
+    },
+    {
+      "rank": 74,
+      "name": "Freshsales",
+      "category": "crm",
+      "score": 22,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/freshsales"
+    },
+    {
+      "rank": 75,
+      "name": "Squarespace",
+      "category": "cms",
+      "score": 22,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/squarespace"
+    },
+    {
+      "rank": 76,
+      "name": "AWS S3",
+      "category": "storage",
+      "score": 22,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/aws-s3"
+    },
+    {
+      "rank": 77,
+      "name": "Google Cloud Storage",
+      "category": "storage",
+      "score": 22,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 10, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/google-cloud-storage"
+    },
+    {
+      "rank": 78,
+      "name": "Slack (comms)",
+      "category": "comms",
+      "score": 22,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/slack"
+    },
+    {
+      "rank": 79,
+      "name": "Discord",
+      "category": "comms",
+      "score": 22,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/discord"
+    },
+    {
+      "rank": 80,
+      "name": "Microsoft Teams",
+      "category": "comms",
+      "score": 22,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 10, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/microsoft-teams"
+    },
+    {
+      "rank": 81,
+      "name": "Firebase",
+      "category": "database",
+      "score": 18,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 10, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/firebase"
+    },
+    {
+      "rank": 82,
+      "name": "Meilisearch",
+      "category": "search",
+      "score": 18,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 0, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/meilisearch"
+    },
+    {
+      "rank": 83,
+      "name": "Segment",
+      "category": "analytics",
+      "score": 18,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/segment"
+    },
+    {
+      "rank": 84,
+      "name": "Matomo",
+      "category": "analytics",
+      "score": 18,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/matomo"
+    },
+    {
+      "rank": 85,
+      "name": "Qdrant",
+      "category": "ai",
+      "score": 18,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 0, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/qdrant"
+    },
+    {
+      "rank": 86,
+      "name": "Chroma",
+      "category": "ai",
+      "score": 18,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/chroma"
+    },
+    {
+      "rank": 87,
+      "name": "Groq",
+      "category": "ai",
+      "score": 18,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 0, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/groq"
+    },
+    {
+      "rank": 88,
+      "name": "Snyk",
+      "category": "devops",
+      "score": 18,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/snyk"
+    },
+    {
+      "rank": 89,
+      "name": "Svelte",
+      "category": "frameworks",
+      "score": 18,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 0, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/svelte"
+    },
+    {
+      "rank": 90,
+      "name": "NestJS",
+      "category": "frameworks",
+      "score": 18,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/nestjs"
+    },
+    {
+      "rank": 91,
+      "name": "Ruby on Rails",
+      "category": "frameworks",
+      "score": 18,
+      "models": {"Claude": 4, "GPT-4": 10, "Gemini": 0, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/ruby-on-rails"
+    },
+    {
+      "rank": 92,
+      "name": "Excalidraw",
+      "category": "design",
+      "score": 18,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 0, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/excalidraw"
+    },
+    {
+      "rank": 93,
+      "name": "Storybook",
+      "category": "design",
+      "score": 18,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/storybook"
+    },
+    {
+      "rank": 94,
+      "name": "Folk",
+      "category": "crm",
+      "score": 18,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 0, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/folk"
+    },
+    {
+      "rank": 95,
+      "name": "Close",
+      "category": "crm",
+      "score": 18,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 0, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/close"
+    },
+    {
+      "rank": 96,
+      "name": "Clay",
+      "category": "crm",
+      "score": 18,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 0, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/clay"
+    },
+    {
+      "rank": 97,
+      "name": "Copper",
+      "category": "crm",
+      "score": 18,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 10, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/copper"
+    },
+    {
+      "rank": 98,
+      "name": "Payload CMS",
+      "category": "cms",
+      "score": 18,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 0, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/payload-cms"
+    },
+    {
+      "rank": 99,
+      "name": "Ghost",
+      "category": "cms",
+      "score": 18,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 0, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/ghost"
+    },
+    {
+      "rank": 100,
+      "name": "Storyblok",
+      "category": "cms",
+      "score": 18,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 10, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/storyblok"
+    },
+    {
+      "rank": 101,
+      "name": "DigitalOcean Spaces",
+      "category": "storage",
+      "score": 18,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 0, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/digitalocean-spaces"
+    },
+    {
+      "rank": 102,
+      "name": "MinIO",
+      "category": "storage",
+      "score": 18,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 0, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/minio"
+    },
+    {
+      "rank": 103,
+      "name": "Bunny CDN",
+      "category": "storage",
+      "score": 18,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 0, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/bunny-cdn"
+    },
+    {
+      "rank": 104,
+      "name": "Ably",
+      "category": "comms",
+      "score": 18,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 0, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/ably"
+    },
+    {
+      "rank": 105,
+      "name": "OneSignal",
+      "category": "comms",
+      "score": 18,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/onesignal"
+    },
+    {
+      "rank": 106,
+      "name": "Square",
+      "category": "payments",
+      "score": 16,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/square"
+    },
+    {
+      "rank": 107,
+      "name": "PayPal",
+      "category": "payments",
+      "score": 16,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/paypal"
+    },
+    {
+      "rank": 108,
+      "name": "MongoDB",
+      "category": "database",
+      "score": 16,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/mongodb"
+    },
+    {
+      "rank": 109,
+      "name": "Redis",
+      "category": "database",
+      "score": 16,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/redis"
+    },
+    {
+      "rank": 110,
+      "name": "Supabase Auth",
+      "category": "auth",
+      "score": 16,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/supabase-auth"
+    },
+    {
+      "rank": 111,
+      "name": "AWS Cognito",
+      "category": "auth",
+      "score": 16,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/aws-cognito"
+    },
+    {
+      "rank": 112,
+      "name": "Netlify",
+      "category": "hosting",
+      "score": 16,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/netlify"
+    },
+    {
+      "rank": 113,
+      "name": "Render",
+      "category": "hosting",
+      "score": 16,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/render"
+    },
+    {
+      "rank": 114,
+      "name": "Cloudflare Pages",
+      "category": "hosting",
+      "score": 16,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/cloudflare-pages"
+    },
+    {
+      "rank": 115,
+      "name": "AWS",
+      "category": "hosting",
+      "score": 16,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/aws"
+    },
+    {
+      "rank": 116,
+      "name": "Heroku",
+      "category": "hosting",
+      "score": 16,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/heroku"
+    },
+    {
+      "rank": 117,
+      "name": "Amazon SES",
+      "category": "email",
+      "score": 16,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/amazon-ses"
+    },
+    {
+      "rank": 118,
+      "name": "Mailchimp",
+      "category": "email",
+      "score": 16,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/mailchimp"
+    },
+    {
+      "rank": 119,
+      "name": "Elasticsearch",
+      "category": "search",
+      "score": 16,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/elasticsearch"
+    },
+    {
+      "rank": 120,
+      "name": "Perplexity",
+      "category": "search",
+      "score": 16,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/perplexity"
+    },
+    {
+      "rank": 121,
+      "name": "Hugging Face",
+      "category": "ai",
+      "score": 16,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/hugging-face"
+    },
+    {
+      "rank": 122,
+      "name": "Terraform",
+      "category": "devops",
+      "score": 16,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/terraform"
+    },
+    {
+      "rank": 123,
+      "name": "Exa",
+      "category": "search",
+      "score": 14,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 0, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/exa"
+    },
+    {
+      "rank": 124,
+      "name": "Brave Search API",
+      "category": "search",
+      "score": 14,
+      "models": {"Claude": 4, "GPT-4": 0, "Gemini": 0, "Grok": 10},
+      "url": "https://aiproductindex.com/#product/brave-search-api"
+    },
+    {
+      "rank": 125,
+      "name": "Umami",
+      "category": "analytics",
+      "score": 14,
+      "models": {"Claude": 10, "GPT-4": 0, "Gemini": 0, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/umami"
+    },
+    {
+      "rank": 126,
+      "name": "Uploadthing",
+      "category": "storage",
+      "score": 14,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 0, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/uploadthing"
+    },
+    {
+      "rank": 127,
+      "name": "Pusher",
+      "category": "comms",
+      "score": 14,
+      "models": {"Claude": 10, "GPT-4": 4, "Gemini": 0, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/pusher"
+    },
+    {
+      "rank": 128,
+      "name": "Plaid",
+      "category": "payments",
+      "score": 12,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/plaid"
+    },
+    {
+      "rank": 129,
+      "name": "Adyen",
+      "category": "payments",
+      "score": 12,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/adyen"
+    },
+    {
+      "rank": 130,
+      "name": "Braintree",
+      "category": "payments",
+      "score": 12,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/braintree"
+    },
+    {
+      "rank": 131,
+      "name": "CockroachDB",
+      "category": "database",
+      "score": 12,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/cockroachdb"
+    },
+    {
+      "rank": 132,
+      "name": "DynamoDB",
+      "category": "database",
+      "score": 12,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/dynamodb"
+    },
+    {
+      "rank": 133,
+      "name": "Railway",
+      "category": "hosting",
+      "score": 12,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/railway"
+    },
+    {
+      "rank": 134,
+      "name": "DigitalOcean",
+      "category": "hosting",
+      "score": 12,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/digitalocean"
+    },
+    {
+      "rank": 135,
+      "name": "Postmark",
+      "category": "email",
+      "score": 12,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/postmark"
+    },
+    {
+      "rank": 136,
+      "name": "Mailgun",
+      "category": "email",
+      "score": 12,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/mailgun"
+    },
+    {
+      "rank": 137,
+      "name": "Brevo",
+      "category": "email",
+      "score": 12,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/brevo"
+    },
+    {
+      "rank": 138,
+      "name": "Apache Solr",
+      "category": "search",
+      "score": 12,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/apache-solr"
+    },
+    {
+      "rank": 139,
+      "name": "Replicate",
+      "category": "ai",
+      "score": 12,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/replicate"
+    },
+    {
+      "rank": 140,
+      "name": "Weights & Biases",
+      "category": "ai",
+      "score": 12,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/weights-biases"
+    },
+    {
+      "rank": 141,
+      "name": "Adobe XD",
+      "category": "design",
+      "score": 12,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/adobe-xd"
+    },
+    {
+      "rank": 142,
+      "name": "Sketch",
+      "category": "design",
+      "score": 12,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/sketch"
+    },
+    {
+      "rank": 143,
+      "name": "InVision",
+      "category": "design",
+      "score": 12,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/invision"
+    },
+    {
+      "rank": 144,
+      "name": "Trello",
+      "category": "productivity",
+      "score": 12,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/trello"
+    },
+    {
+      "rank": 145,
+      "name": "Wasabi",
+      "category": "storage",
+      "score": 12,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 0, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/wasabi"
+    },
+    {
+      "rank": 146,
+      "name": "Vonage",
+      "category": "comms",
+      "score": 12,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 4, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/vonage"
+    },
+    {
+      "rank": 147,
+      "name": "Chargebee",
+      "category": "payments",
+      "score": 8,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 0, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/chargebee"
+    },
+    {
+      "rank": 148,
+      "name": "Recurly",
+      "category": "payments",
+      "score": 8,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 0, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/recurly"
+    },
+    {
+      "rank": 149,
+      "name": "Paddle",
+      "category": "payments",
+      "score": 8,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 0, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/paddle"
+    },
+    {
+      "rank": 150,
+      "name": "LemonSqueezy",
+      "category": "payments",
+      "score": 8,
+      "models": {"Claude": 4, "GPT-4": 0, "Gemini": 0, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/lemonsqueezy"
+    },
+    {
+      "rank": 151,
+      "name": "PlanetScale",
+      "category": "database",
+      "score": 8,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 0, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/planetscale"
+    },
+    {
+      "rank": 152,
+      "name": "Neon",
+      "category": "database",
+      "score": 8,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 0, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/neon"
+    },
+    {
+      "rank": 153,
+      "name": "Turso",
+      "category": "database",
+      "score": 8,
+      "models": {"Claude": 4, "GPT-4": 0, "Gemini": 0, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/turso"
+    },
+    {
+      "rank": 154,
+      "name": "Kinde",
+      "category": "auth",
+      "score": 8,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 0, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/kinde"
+    },
+    {
+      "rank": 155,
+      "name": "WorkOS",
+      "category": "auth",
+      "score": 8,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 0, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/workos"
+    },
+    {
+      "rank": 156,
+      "name": "Stytch",
+      "category": "auth",
+      "score": 8,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 0, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/stytch"
+    },
+    {
+      "rank": 157,
+      "name": "Descope",
+      "category": "auth",
+      "score": 8,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 0, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/descope"
+    },
+    {
+      "rank": 158,
+      "name": "Fly.io",
+      "category": "hosting",
+      "score": 8,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 0, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/fly-io"
+    },
+    {
+      "rank": 159,
+      "name": "Loops",
+      "category": "email",
+      "score": 8,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 0, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/loops"
+    },
+    {
+      "rank": 160,
+      "name": "SparkPost",
+      "category": "email",
+      "score": 8,
+      "models": {"Claude": 4, "GPT-4": 4, "Gemini": 0, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/sparkpost"
+    },
+    {
+      "rank": 161,
+      "name": "Penpot",
+      "category": "design",
+      "score": 8,
+      "models": {"Claude": 4, "GPT-4": 0, "Gemini": 0, "Grok": 4},
+      "url": "https://aiproductindex.com/#product/penpot"
+    },
+    {
+      "rank": 162,
+      "name": "Plunk",
+      "category": "email",
+      "score": 4,
+      "models": {"Claude": 4, "GPT-4": 0, "Gemini": 0, "Grok": 0},
+      "url": "https://aiproductindex.com/#product/plunk"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "agora",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:unit": "node --test test/extract.test.js test/aliases.test.js test/tasks.test.js test/frontend.test.js",
+    "test:integration": "node --test test/rankings-api.test.js test/compute-rankings.test.js test/openrouter.test.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1"
+  }
+}

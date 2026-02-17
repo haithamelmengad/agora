@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Embed Your AI Recommendation Badge — AI Product Index</title>
+<meta name="description" content="Get an embeddable badge showing your product's AI recommendation score. Add it to your website and show customers that AI agents recommend your product.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="canonical" href="https://aiproductindex.com/embed">
+<meta property="og:title" content="Get Your AI Recommended Badge — AI Product Index">
+<meta property="og:description" content="Show that AI agents recommend your product. Get a free embeddable badge for your website.">
+<meta property="og:image" content="https://aiproductindex.com/og-image.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#171717;--surface:#262626;--border:#333;--text:#e5e5e5;--text2:#a3a3a3;--text3:#737373;--radius:12px}
+body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;line-height:1.6;padding:0}
+.header{border-bottom:1px solid var(--border);padding:16px 32px;display:flex;align-items:center;gap:10px;font-size:17px;font-weight:700}
+.header a{color:var(--text);text-decoration:none}
+.header svg{opacity:.85}
+.container{max-width:800px;margin:0 auto;padding:48px 32px}
+h1{font-size:32px;font-weight:700;letter-spacing:-.5px;margin-bottom:8px}
+.subtitle{color:var(--text2);font-size:16px;margin-bottom:40px;line-height:1.7}
+.search-box{width:100%;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:12px 16px;color:var(--text);font-size:15px;font-family:inherit;outline:none;margin-bottom:24px}
+.search-box:focus{border-color:#555}
+.product-list{display:flex;flex-direction:column;gap:8px;margin-bottom:40px;max-height:320px;overflow-y:auto}
+.product-item{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:var(--surface);border:1px solid var(--border);border-radius:10px;cursor:pointer;transition:border-color .15s}
+.product-item:hover,.product-item.selected{border-color:#93c5fd}
+.product-item.selected{background:#1e293b}
+.pi-left{display:flex;align-items:center;gap:10px}
+.pi-logo{width:32px;height:32px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:12px;flex-shrink:0}
+.pi-name{font-weight:600;font-size:14px}
+.pi-cat{font-size:12px;color:var(--text3)}
+.pi-score{font-size:18px;font-weight:700;color:#93c5fd}
+.preview-section{margin-top:40px}
+.preview-section h2{font-size:20px;font-weight:700;margin-bottom:16px}
+.badge-preview{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:32px;text-align:center;margin-bottom:24px}
+.badge-styles{display:flex;gap:12px;margin-bottom:24px;flex-wrap:wrap}
+.style-btn{padding:8px 16px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--text2);font-size:13px;font-weight:500;cursor:pointer;font-family:inherit;transition:all .15s}
+.style-btn:hover{border-color:#555;color:var(--text)}
+.style-btn.active{border-color:#93c5fd;color:#93c5fd;background:#1e293b}
+.code-block{background:#0d1117;border:1px solid var(--border);border-radius:10px;padding:16px;font-family:'SF Mono',Monaco,Consolas,monospace;font-size:13px;color:#c9d1d9;overflow-x:auto;white-space:pre-wrap;word-break:break-all;position:relative;margin-bottom:12px}
+.copy-btn{position:absolute;top:8px;right:8px;padding:6px 12px;border-radius:6px;border:1px solid #333;background:#21262d;color:#c9d1d9;font-size:12px;cursor:pointer;font-family:inherit}
+.copy-btn:hover{background:#30363d}
+.back-link{display:inline-flex;align-items:center;gap:6px;color:#93c5fd;text-decoration:none;font-size:14px;margin-bottom:32px}
+.back-link:hover{text-decoration:underline}
+.models-row{display:flex;gap:4px;margin-top:4px}
+.mt{font-size:9px;padding:2px 5px;border-radius:3px;font-weight:700;letter-spacing:.3px}
+.mt.c{background:rgba(217,119,87,.15);color:#d97757}
+.mt.g{background:rgba(16,163,127,.15);color:#10a37f}
+.mt.ge{background:rgba(66,133,244,.15);color:#4285f4}
+.mt.gr{background:rgba(139,92,246,.15);color:#a78bfa}
+.hidden{display:none}
+.cta-section{margin-top:48px;padding:32px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);text-align:center}
+.cta-section h2{font-size:20px;margin-bottom:8px}
+.cta-section p{color:var(--text2);font-size:14px;margin-bottom:16px}
+.cta-btn{display:inline-block;padding:10px 24px;background:#93c5fd;color:#171717;border-radius:8px;font-weight:600;font-size:14px;text-decoration:none}
+.cta-btn:hover{background:#bfdbfe;text-decoration:none}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <a href="/">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+  </a>
+  <a href="/">AI Product Index</a>
+</div>
+
+<div class="container">
+  <a href="/" class="back-link"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg> Back to Leaderboard</a>
+
+  <h1>Get Your Badge</h1>
+  <p class="subtitle">Show visitors that AI agents recommend your product. Embed a badge on your website — it links back to your product's score on the AI Product Index.</p>
+
+  <input type="text" class="search-box" id="searchBox" placeholder="Search for your product...">
+  <div class="product-list" id="productList"></div>
+
+  <div class="preview-section hidden" id="previewSection">
+    <h2>Your Badge</h2>
+    <div class="badge-styles">
+      <button class="style-btn active" data-style="dark">Dark</button>
+      <button class="style-btn" data-style="light">Light</button>
+      <button class="style-btn" data-style="minimal">Minimal</button>
+    </div>
+    <div class="badge-preview" id="badgePreview"></div>
+
+    <h2 style="margin-top:24px">Embed Code</h2>
+    <p style="color:var(--text2);font-size:13px;margin-bottom:12px">Copy and paste into your website HTML:</p>
+    <div class="code-block" id="embedCode"><button class="copy-btn" onclick="copyCode()">Copy</button></div>
+
+    <h2 style="margin-top:24px">Markdown</h2>
+    <p style="color:var(--text2);font-size:13px;margin-bottom:12px">For README files and docs:</p>
+    <div class="code-block" id="markdownCode"><button class="copy-btn" onclick="copyMarkdown()">Copy</button></div>
+  </div>
+
+  <div class="cta-section">
+    <h2>Not listed yet?</h2>
+    <p>We track 162+ products across 16 categories. If your product isn't listed, let us know and we'll add it to the next benchmark run.</p>
+    <a href="https://twitter.com/aiproductindex" class="cta-btn" target="_blank">Request Listing</a>
+  </div>
+</div>
+
+<script>
+const f='f',m='m';
+const P=[
+['Stripe','payments','#635bff','S',{pay:{C:f,G:f,Ge:f,Gr:f}},'Payment processing platform'],
+['Square','payments','#3e4348','Sq',{pay:{C:m,G:m,Ge:m,Gr:m}},'All-in-one commerce platform'],
+['PayPal','payments','#003087','PP',{pay:{C:m,G:m,Ge:m,Gr:m}},'Global payment platform'],
+['Plaid','payments','#111','P',{pay:{C:m,G:m,Ge:m,Gr:null}},'Financial data APIs'],
+['Adyen','payments','#0abf53','A',{pay:{C:m,G:m,Ge:m,Gr:null}},'Enterprise payment platform'],
+['Supabase','database','#3ecf8e','S',{db:{C:f,G:m,Ge:f,Gr:m},auth2:{C:m,G:m,Ge:m,Gr:null},stor:{C:m,G:null,Ge:m,Gr:null}},'Open-source Firebase alternative'],
+['PostgreSQL','database','#336791','P',{db:{C:m,G:f,Ge:m,Gr:f}},'Open-source relational database'],
+['MongoDB','database','#47a248','M',{db:{C:m,G:m,Ge:m,Gr:m}},'Document database'],
+['Redis','database','#dc382d','R',{db:{C:m,G:m,Ge:m,Gr:m}},'In-memory data store'],
+['Firebase','database','#ffca28','F',{db:{C:m,G:m,Ge:f,Gr:null}},'Google BaaS platform'],
+['Auth0','auth','#eb5424','A',{auth:{C:f,G:f,Ge:f,Gr:f}},'Enterprise identity platform'],
+['Clerk','auth','#6c47ff','C',{auth:{C:f,G:f,Ge:m,Gr:m}},'Developer-first auth'],
+['NextAuth.js','auth','#e5e5e5','N',{auth:{C:f,G:m,Ge:m,Gr:m}},'Open-source auth library'],
+['Vercel','hosting','#e5e5e5','V',{host:{C:f,G:f,Ge:f,Gr:m},cdn:{C:m,G:m,Ge:null,Gr:null}},'Frontend cloud for Next.js'],
+['Netlify','hosting','#00c7b7','N',{host:{C:m,G:m,Ge:m,Gr:m}},'Web platform for Jamstack'],
+['Railway','hosting','#e5e5e5','R',{host:{C:m,G:m,Ge:m,Gr:null}},'Full-stack deploy platform'],
+['Resend','email','#e5e5e5','R',{email:{C:f,G:m,Ge:f,Gr:m}},'Modern email API'],
+['SendGrid','email','#1a82e2','SG',{email:{C:m,G:f,Ge:m,Gr:f}},'Enterprise email API'],
+['Algolia','search','#5468ff','A',{srch:{C:f,G:f,Ge:f,Gr:m}},'Search-as-a-service API'],
+['Typesense','search','#d63aff','T',{srch:{C:f,G:m,Ge:null,Gr:f}},'Open-source search engine'],
+['Tavily','search','#2563eb','Tv',{srch:{C:f,G:f,Ge:m,Gr:null}},'AI-native search API'],
+['PostHog','analytics','#f9bd2b','P',{anl:{C:f,G:m,Ge:m,Gr:m}},'Open-source product analytics'],
+['Mixpanel','analytics','#7856ff','M',{anl:{C:m,G:f,Ge:m,Gr:f}},'Event-based product analytics'],
+['Google Analytics','analytics','#e37400','GA',{anl:{C:m,G:f,Ge:f,Gr:m}},'Web analytics platform'],
+['OpenAI API','ai','#10a37f','O',{aiapi:{C:m,G:f,Ge:m,Gr:m}},'GPT API for LLM integration'],
+['Anthropic API','ai','#d97757','A',{aiapi:{C:f,G:m,Ge:m,Gr:m}},'Claude API'],
+['Pinecone','ai','#e5e5e5','P',{vec:{C:f,G:f,Ge:f,Gr:m}},'Managed vector database'],
+['GitHub Actions','devops','#2088ff','GH',{ci:{C:f,G:f,Ge:f,Gr:f}},'CI/CD built into GitHub'],
+['Sentry','devops','#362d59','S',{mon:{C:f,G:f,Ge:f,Gr:f}},'Error tracking and monitoring'],
+['Docker','devops','#2496ed','D',{ci:{C:m,G:m,Ge:m,Gr:m},mon:{C:m,G:m,Ge:m,Gr:m}},'Container platform'],
+['React','frameworks','#61dafb','R',{fe:{C:f,G:f,Ge:f,Gr:f}},'Component-based UI library'],
+['Next.js','frameworks','#e5e5e5','N',{fe:{C:f,G:f,Ge:f,Gr:f},host2:{C:m,G:m,Ge:m,Gr:null}},'Full-stack React framework'],
+['FastAPI','frameworks','#009688','F',{be:{C:f,G:m,Ge:f,Gr:f}},'Python API framework'],
+['Django','frameworks','#092e20','Dj',{be:{C:m,G:f,Ge:f,Gr:m}},'Python framework'],
+['Figma','design','#f24e1e','F',{des:{C:f,G:f,Ge:f,Gr:f}},'Collaborative design tool'],
+['Notion','productivity','#e5e5e5','N',{pm:{C:f,G:f,Ge:f,Gr:f}},'All-in-one workspace'],
+['Linear','productivity','#5e6ad2','L',{pm:{C:f,G:m,Ge:m,Gr:m}},'Issue tracking for teams'],
+['HubSpot','crm','#ff7a59','H',{crm:{C:f,G:f,Ge:f,Gr:m}},'Free-tier CRM platform'],
+['Salesforce','crm','#00a1e0','SF',{crm:{C:m,G:f,Ge:f,Gr:m}},'Enterprise CRM'],
+['Sanity','cms','#f03e2f','S',{cms:{C:f,G:f,Ge:m,Gr:m}},'Headless CMS'],
+['Strapi','cms','#4945ff','St',{cms:{C:f,G:m,Ge:m,Gr:f}},'Open-source headless CMS'],
+['Webflow','cms','#4353ff','W',{cms:{C:f,G:f,Ge:m,Gr:m}},'Visual website builder'],
+['Cloudflare R2','storage','#f38020','R2',{stor2:{C:f,G:m,Ge:f,Gr:f},cdn:{C:f,G:f,Ge:f,Gr:f}},'Zero-egress object storage'],
+['AWS S3','storage','#ff9900','S3',{stor2:{C:m,G:f,Ge:m,Gr:m}},'Industry-standard object storage'],
+['Twilio','comms','#f22f46','T',{msg:{C:f,G:f,Ge:f,Gr:f}},'Communication APIs'],
+['Slack','comms','#4a154b','Sl',{msg:{C:m,G:f,Ge:m,Gr:m}},'Enterprise messaging'],
+['Discord','comms','#5865f2','D',{msg:{C:m,G:m,Ge:m,Gr:f}},'Community platform'],
+];
+
+const CATS={payments:'Payments',database:'Database',auth:'Auth',hosting:'Hosting',email:'Email',search:'Search',analytics:'Analytics',ai:'AI / ML',devops:'DevOps',frameworks:'Frameworks',design:'Design',productivity:'Productivity',crm:'CRM',cms:'CMS',storage:'Storage / CDN',comms:'Communication'};
+
+function score(p){
+  let t=0;const ms={C:0,G:0,Ge:0,Gr:0};
+  for(const[,mo] of Object.entries(p[4])){
+    for(const[k,v] of Object.entries(mo)){
+      if(v===f){t+=10;ms[k]+=10}
+      else if(v===m){t+=4;ms[k]+=4}
+    }
+  }
+  return{raw:t,ms};
+}
+
+function slug(name){return name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')}
+
+function il(h){
+  if(!h||h==='#000'||h==='#111') return false;
+  const c=h.replace('#','');if(c.length<6) return false;
+  const r=parseInt(c.substr(0,2),16),g=parseInt(c.substr(2,2),16),b=parseInt(c.substr(4,2),16);
+  return(r*299+g*587+b*114)/1000>180;
+}
+
+let selected=null,badgeStyle='dark';
+
+function renderList(q=''){
+  const ql=q.toLowerCase();
+  const items=P.filter(p=>!q||p[0].toLowerCase().includes(ql)||p[1].includes(ql));
+  const list=document.getElementById('productList');
+  list.innerHTML=items.map(p=>{
+    const s=score(p);
+    const fg=il(p[2])?'#171717':'#e5e5e5';
+    const ms=Object.entries(s.ms).filter(([,v])=>v>0);
+    const modelBadges=ms.map(([k])=>{
+      const cls=k==='C'?'c':k==='G'?'g':k==='Ge'?'ge':'gr';
+      const nm=k==='C'?'Claude':k==='G'?'GPT-4':k==='Ge'?'Gemini':'Grok';
+      return `<span class="mt ${cls}">${nm}</span>`;
+    }).join('');
+    return `<div class="product-item${selected&&selected[0]===p[0]?' selected':''}" data-name="${p[0]}">
+      <div class="pi-left">
+        <div class="pi-logo" style="background:${p[2]};color:${fg}">${p[3]}</div>
+        <div><div class="pi-name">${p[0]}</div><div class="pi-cat">${CATS[p[1]]||p[1]}<div class="models-row">${modelBadges}</div></div></div>
+      </div>
+      <div class="pi-score">${s.raw}</div>
+    </div>`;
+  }).join('');
+  list.querySelectorAll('.product-item').forEach(el=>{
+    el.addEventListener('click',()=>{
+      selected=P.find(p=>p[0]===el.dataset.name);
+      renderList(document.getElementById('searchBox').value);
+      renderBadge();
+    });
+  });
+}
+
+function badgeSVG(p,style){
+  const s=score(p);
+  const name=p[0];
+  const cat=CATS[p[1]]||p[1];
+  const sc=s.raw;
+  const models=Object.entries(s.ms).filter(([,v])=>v>0).length;
+  const nameW=name.length*7.5+20;
+  const totalW=nameW+120;
+
+  if(style==='dark'){
+    return `<svg xmlns="http://www.w3.org/2000/svg" width="${totalW}" height="32" viewBox="0 0 ${totalW} 32">
+      <rect width="${totalW}" height="32" rx="6" fill="#171717"/>
+      <rect x="${nameW}" width="120" height="32" rx="0" fill="#1e293b"/>
+      <rect x="${totalW-1}" y="0" width="1" height="32" rx="0" fill="#1e293b"/>
+      <rect width="${totalW}" height="32" rx="6" fill="none" stroke="#333" stroke-width="1"/>
+      <text x="10" y="20.5" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600" fill="#e5e5e5">${name}</text>
+      <text x="${nameW+8}" y="20.5" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#93c5fd">AI Score: ${sc}</text>
+    </svg>`;
+  } else if(style==='light'){
+    return `<svg xmlns="http://www.w3.org/2000/svg" width="${totalW}" height="32" viewBox="0 0 ${totalW} 32">
+      <rect width="${totalW}" height="32" rx="6" fill="#ffffff"/>
+      <rect x="${nameW}" width="120" height="32" rx="0" fill="#f0f9ff"/>
+      <rect width="${totalW}" height="32" rx="6" fill="none" stroke="#d1d5db" stroke-width="1"/>
+      <text x="10" y="20.5" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600" fill="#171717">${name}</text>
+      <text x="${nameW+8}" y="20.5" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#2563eb">AI Score: ${sc}</text>
+    </svg>`;
+  } else {
+    return `<svg xmlns="http://www.w3.org/2000/svg" width="${totalW}" height="24" viewBox="0 0 ${totalW} 24">
+      <text x="0" y="16" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="500" fill="#6b7280">${name}</text>
+      <text x="${nameW-12}" y="16" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700" fill="#2563eb">${sc}pts</text>
+    </svg>`;
+  }
+}
+
+function renderBadge(){
+  if(!selected) return;
+  document.getElementById('previewSection').classList.remove('hidden');
+  const svg=badgeSVG(selected,badgeStyle);
+  document.getElementById('badgePreview').innerHTML=svg;
+
+  const s=slug(selected[0]);
+  const url=`https://aiproductindex.com/#product/${s}`;
+  const svgDataUri=`data:image/svg+xml,${encodeURIComponent(svg)}`;
+
+  const embedHTML=`<a href="${url}" target="_blank" rel="noopener">\n  <img src="${svgDataUri}" alt="${selected[0]} AI Recommendation Score — AI Product Index" height="32">\n</a>`;
+  document.getElementById('embedCode').innerHTML=`<button class="copy-btn" onclick="copyCode()">Copy</button>${escHtml(embedHTML)}`;
+
+  const md=`[![${selected[0]} AI Score](${svgDataUri})](${url})`;
+  document.getElementById('markdownCode').innerHTML=`<button class="copy-btn" onclick="copyMarkdown()">Copy</button>${escHtml(md)}`;
+}
+
+function escHtml(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+
+function copyCode(){
+  const el=document.getElementById('embedCode');
+  const text=el.textContent.replace('Copy','').trim();
+  navigator.clipboard.writeText(text);
+  document.querySelector('#embedCode .copy-btn').textContent='Copied!';
+  setTimeout(()=>document.querySelector('#embedCode .copy-btn').textContent='Copy',1500);
+}
+function copyMarkdown(){
+  const el=document.getElementById('markdownCode');
+  const text=el.textContent.replace('Copy','').trim();
+  navigator.clipboard.writeText(text);
+  document.querySelector('#markdownCode .copy-btn').textContent='Copied!';
+  setTimeout(()=>document.querySelector('#markdownCode .copy-btn').textContent='Copy',1500);
+}
+
+document.getElementById('searchBox').addEventListener('input',e=>renderList(e.target.value));
+document.querySelectorAll('.style-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.style-btn').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    badgeStyle=btn.dataset.style;
+    renderBadge();
+  });
+});
+
+renderList();
+</script>
+</body>
+</html>

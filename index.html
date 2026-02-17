@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Product Index — Which Software Products Do AI Agents Actually Recommend?</title>
+<meta name="description" content="Live rankings of 150+ software products by how often AI agents like ChatGPT, Claude, Gemini and Grok recommend them. Based on benchmark prompts across leading AI models. Updated weekly.">
+<meta name="keywords" content="AI product recommendations, AI tool rankings, ChatGPT recommended tools, Claude recommended tools, best developer tools 2026, AI agent preferences, software product leaderboard, vibe coding stack">
+<meta name="author" content="AI Product Index">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://aiproductindex.com">
+<link rel="alternate" type="application/rss+xml" title="AI Product Index" href="/feed.xml">
+<meta name="theme-color" content="#171717">
+
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/og-image.png">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI Product Index — Which Products Do AI Agents Pick?">
+<meta property="og:description" content="Live rankings of 162+ software products by AI recommendation frequency. Benchmarked across Claude, GPT-4o, Gemini and Grok. See which tools AI agents actually choose.">
+<meta property="og:url" content="https://aiproductindex.com">
+<meta property="og:site_name" content="AI Product Index">
+<meta property="og:image" content="https://aiproductindex.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI Product Index — Which Products Do AI Agents Actually Recommend? 162+ products ranked across 16 categories and 4 AI models.">
+<meta property="og:locale" content="en_US">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI Product Index — Which Products Do AI Agents Pick?">
+<meta name="twitter:description" content="Live rankings of 162+ software products by AI recommendation frequency. Benchmarked across Claude, GPT-4o, Gemini and Grok.">
+<meta name="twitter:image" content="https://aiproductindex.com/og-image.png">
+<meta name="twitter:image:alt" content="AI Product Index leaderboard showing product rankings by AI agent recommendations">
+
+<!-- JSON-LD Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "AI Product Index",
+  "description": "Rankings of software products by how frequently AI agents recommend them. Benchmarked across Claude, GPT-4o, Gemini, and Grok.",
+  "url": "https://aiproductindex.com",
+  "applicationCategory": "TechnologyApplication",
+  "operatingSystem": "Web",
+  "image": "https://aiproductindex.com/og-image.png",
+  "author": {
+    "@type": "Organization",
+    "name": "AI Product Index"
+  },
+  "dateModified": "2026-02-06",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#171717;--sidebar:#1a1a1a;--surface:#262626;--surface-hover:#2e2e2e;
+  --border:#333;--border-light:#2a2a2a;
+  --text:#e5e5e5;--text2:#a3a3a3;--text3:#737373;
+  --tab-active:#363636;--tab-hover:#2a2a2a;--link:#93c5fd;--radius:12px;
+}
+body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;line-height:1.5;min-height:100vh;display:flex;font-size:14px}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+.sidebar{width:220px;min-height:100vh;background:var(--sidebar);border-right:1px solid var(--border-light);padding:20px 0;flex-shrink:0;display:flex;flex-direction:column;position:fixed;left:0;top:0;bottom:0;z-index:50;overflow-y:auto}
+.sidebar-brand{display:flex;align-items:center;gap:10px;padding:0 20px;margin-bottom:28px;font-size:17px;font-weight:700;letter-spacing:-.3px}
+.sidebar-brand svg{opacity:.85;flex-shrink:0}
+.sidebar-nav{display:flex;flex-direction:column;gap:2px;padding:0 8px}
+.sidebar-nav a{display:flex;align-items:center;gap:10px;padding:8px 12px;border-radius:8px;color:var(--text2);font-size:13px;font-weight:500;transition:all .15s;text-decoration:none;cursor:pointer}
+.sidebar-nav a:hover{background:var(--surface);color:var(--text)}
+.sidebar-nav a.active{color:var(--text);background:var(--surface)}
+.sidebar-nav a svg{opacity:.5;flex-shrink:0}
+.sidebar-nav a.active svg{opacity:.85}
+.sidebar-section{padding:20px 20px 8px;font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:1.5px;color:var(--text3)}
+.sidebar-footer{margin-top:auto;padding:16px 20px;font-size:11px;color:var(--text3);line-height:1.6}
+.main{margin-left:220px;flex:1;min-width:0}
+.topbar{display:flex;align-items:center;gap:4px;padding:12px 32px;border-bottom:1px solid var(--border-light);overflow-x:auto;position:sticky;top:0;background:var(--bg);z-index:40}
+.tab{padding:7px 16px;border-radius:8px;font-size:13px;font-weight:500;color:var(--text2);cursor:pointer;white-space:nowrap;transition:all .15s;border:none;background:none;font-family:inherit}
+.tab:hover{background:var(--tab-hover);color:var(--text)}
+.tab.active{background:var(--tab-active);color:var(--text)}
+.content{padding:32px}
+.page-title{font-size:28px;font-weight:700;letter-spacing:-.3px;margin-bottom:8px}
+.page-desc{color:var(--text2);font-size:15px;max-width:720px;margin-bottom:32px;line-height:1.7}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(480px,1fr));gap:20px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden}
+.card-header{display:flex;align-items:center;justify-content:space-between;padding:20px 24px 16px}
+.card-title{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:600}
+.card-title svg{opacity:.5}
+.card-meta{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--text3)}
+.card-meta svg{opacity:.4}
+.lb-table{width:100%;border-collapse:collapse}
+.lb-table thead th{font-size:13px;font-weight:500;color:var(--text3);padding:10px 24px;text-align:left;border-bottom:1px solid var(--border-light);cursor:pointer;user-select:none;white-space:nowrap}
+.lb-table thead th:last-child{text-align:right;padding-right:24px}
+.lb-table thead th .si{font-size:9px;margin-left:3px;opacity:.4}
+.lb-table tbody tr{transition:background .12s;cursor:pointer}
+.lb-table tbody tr:hover{background:var(--surface-hover)}
+.lb-table tbody td{padding:12px 24px;border-bottom:1px solid var(--border-light);vertical-align:middle}
+.lb-table tbody tr:last-child td{border-bottom:none}
+.lb-table tbody td:last-child{text-align:right;padding-right:24px;font-weight:500;font-variant-numeric:tabular-nums}
+.rc{width:56px;text-align:center;font-size:14px;color:var(--text3);font-weight:500}
+.pc{display:flex;align-items:center;gap:10px}
+.pl{width:28px;height:28px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:11px;flex-shrink:0}
+.pn{font-weight:500;font-size:14px}
+.models-col{display:flex;gap:3px}
+.mt{font-size:9px;padding:2px 5px;border-radius:3px;font-weight:700;letter-spacing:.3px}
+.mt.c{background:rgba(217,119,87,.15);color:#d97757}
+.mt.g{background:rgba(16,163,127,.15);color:#10a37f}
+.mt.ge{background:rgba(66,133,244,.15);color:#4285f4}
+.mt.gr{background:rgba(139,92,246,.15);color:#a78bfa}
+.search-container{display:none;padding:0 32px 24px}
+.search-container.visible{display:block}
+.search-wrap{position:relative;display:inline-block;width:100%;max-width:400px}
+.search-wrap svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--text3)}
+.search-input{width:100%;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:10px 14px 10px 38px;color:var(--text);font-size:14px;font-family:inherit;outline:none}
+.search-input:focus{border-color:#555}
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:100;align-items:center;justify-content:center;padding:24px}
+.modal-overlay.open{display:flex}
+.modal{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);max-width:560px;width:100%;max-height:80vh;overflow-y:auto;padding:28px 32px}
+.modal-close{float:right;background:none;border:none;color:var(--text3);font-size:20px;cursor:pointer;padding:4px 8px;line-height:1}
+.modal-close:hover{color:var(--text)}
+.modal h2{font-size:20px;font-weight:600;margin-bottom:4px}
+.modal-sub{color:var(--text2);font-size:13px;margin-bottom:20px}
+.modal-score{font-size:40px;font-weight:700;margin-bottom:4px}
+.modal-sec{margin-top:20px}
+.modal-sec h4{font-size:11px;font-weight:600;color:var(--text3);text-transform:uppercase;letter-spacing:.5px;margin-bottom:10px}
+.pi{background:var(--bg);border:1px solid var(--border-light);border-radius:8px;padding:12px 14px;margin-bottom:8px}
+.pi .pt{color:var(--text2);font-size:13px;font-style:italic;margin-bottom:8px}
+.pi .pm{display:flex;gap:6px;flex-wrap:wrap}
+.empty{text-align:center;padding:48px 20px;color:var(--text3)}
+.share-row{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.share-btn{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:8px;font-size:12px;font-weight:600;cursor:pointer;border:1px solid var(--border);background:var(--bg);color:var(--text2);font-family:inherit;transition:all .15s;text-decoration:none}
+.share-btn:hover{border-color:#555;color:var(--text);text-decoration:none}
+.share-btn.tw{background:rgba(29,155,240,.1);border-color:rgba(29,155,240,.3);color:#1d9bf0}
+.share-btn.tw:hover{background:rgba(29,155,240,.2)}
+.share-btn.badge{background:rgba(147,197,253,.1);border-color:rgba(147,197,253,.3);color:#93c5fd}
+.share-btn.badge:hover{background:rgba(147,197,253,.2)}
+/* Animated infographic */
+.infographic{margin:0 0 32px;position:relative;overflow:hidden}
+.ig-flow{display:flex;flex-direction:column;gap:0;margin:0 0 32px}
+.ig-step{display:flex;align-items:center;gap:16px;opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}
+.ig-step.vis{opacity:1;transform:translateY(0)}
+.ig-step .ig-icon{width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;position:relative;z-index:1}
+.ig-step .ig-body{flex:1;padding:14px 18px;background:var(--surface);border:1px solid var(--border);border-radius:10px}
+.ig-step .ig-label{font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:2px}
+.ig-step .ig-text{font-size:14px;font-weight:600;color:var(--text)}
+.ig-line{width:2px;height:0;margin-left:23px;transition:height .4s ease;overflow:hidden}
+.ig-line.vis{height:24px}
+.ig-bars{display:flex;flex-direction:column;gap:10px}
+.ig-bar-row{display:flex;align-items:center;gap:12px;opacity:0;transform:translateX(-16px);transition:opacity .4s ease,transform .4s ease}
+.ig-bar-row.vis{opacity:1;transform:translateX(0)}
+.ig-bar-name{width:80px;font-size:13px;font-weight:600;color:var(--text);text-align:right}
+.ig-bar-track{flex:1;height:24px;background:var(--surface);border-radius:6px;overflow:hidden}
+.ig-bar-fill{height:100%;border-radius:6px;width:0;transition:width 1s cubic-bezier(.4,0,.2,1)}
+.ig-bar-score{width:32px;font-size:13px;font-weight:700;color:var(--text2)}
+.ig-section-label{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin:0 0 14px;padding-bottom:8px;border-bottom:1px solid var(--border)}
+.ig-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:28px}
+.ig-stat{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px;text-align:center;opacity:0;transform:scale(.95);transition:opacity .4s ease,transform .4s ease}
+.ig-stat.vis{opacity:1;transform:scale(1)}
+.ig-stat .ig-num{font-size:28px;font-weight:800;letter-spacing:-1px}
+.ig-stat .ig-desc{font-size:11px;color:var(--text2);margin-top:2px}
+@keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}
+.ig-dot{width:6px;height:6px;border-radius:50%;display:inline-block;animation:pulse 2s infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.ig-float{animation:float 3s ease-in-out infinite}
+.opp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px;margin:20px 0}
+.opp-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px;cursor:default;transition:border-color .15s}
+.opp-card:hover{border-color:#555}
+.opp-card h3{font-size:15px;font-weight:600;margin-bottom:4px;display:flex;align-items:center;gap:8px}
+.opp-card .opp-cat{font-size:12px;color:var(--text3);margin-bottom:12px}
+.opp-meter{height:6px;background:var(--border);border-radius:3px;overflow:hidden;margin-bottom:8px}
+.opp-meter-fill{height:100%;border-radius:3px;transition:width .3s}
+.opp-stat-row{display:flex;justify-content:space-between;font-size:12px;color:var(--text2);margin-bottom:2px}
+.opp-stat-row strong{color:var(--text)}
+.opp-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.opp-tag{font-size:11px;padding:3px 8px;border-radius:4px;background:var(--tab-active);color:var(--text2)}
+.opp-tag.hot{background:rgba(239,68,68,0.15);color:#f87171}
+.opp-tag.warm{background:rgba(251,191,36,0.15);color:#fbbf24}
+.opp-tag.cool{background:rgba(96,165,250,0.15);color:#60a5fa}
+.opp-section{margin:32px 0 16px;padding-bottom:8px;border-bottom:1px solid var(--border)}
+.opp-section h2{font-size:18px;font-weight:700;margin-bottom:4px}
+.opp-section p{font-size:13px;color:var(--text2);max-width:680px}
+.playbook{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin:16px 0}
+.play-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px}
+.play-card h4{font-size:14px;font-weight:600;margin-bottom:6px;display:flex;align-items:center;gap:8px}
+.play-card p{font-size:12px;color:var(--text2);line-height:1.6}
+.play-card .play-impact{font-size:11px;font-weight:600;margin-top:8px;padding:3px 8px;border-radius:4px;display:inline-block}
+.impact-high{background:rgba(74,222,128,0.15);color:#4ade80}
+.impact-med{background:rgba(251,191,36,0.15);color:#fbbf24}
+.gap-table{width:100%;border-collapse:collapse;margin:16px 0}
+.gap-table th{text-align:left;font-size:11px;font-weight:600;color:var(--text3);text-transform:uppercase;letter-spacing:.5px;padding:8px 12px;border-bottom:1px solid var(--border)}
+.gap-table td{font-size:13px;padding:10px 12px;border-bottom:1px solid var(--border-light)}
+.gap-table tr:hover td{background:var(--surface-hover)}
+.gap-signal{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
+.signal-strong{background:#4ade80}
+.signal-medium{background:#fbbf24}
+.signal-weak{background:#f87171}
+@media(max-width:1000px){.sidebar{display:none}.main{margin-left:0}.card-grid{grid-template-columns:1fr}.content{padding:24px 16px}.topbar{padding:12px 16px}}
+@media(max-width:600px){.models-col{display:none}.lb-table thead th,.lb-table tbody td{padding:10px 12px}}
+</style>
+</head>
+<body>
+
+<aside class="sidebar" role="navigation" aria-label="Main navigation">
+  <div class="sidebar-brand">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+    AI Product Index
+  </div>
+  <nav class="sidebar-nav" id="sidebarNav">
+    <a class="active" data-action="leaderboard">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+      Leaderboard
+    </a>
+    <a data-action="search">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      Search
+    </a>
+    <a data-action="opportunities">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      Build for Agents
+    </a>
+  </nav>
+  <div class="sidebar-section">Resources</div>
+  <nav class="sidebar-nav">
+    <a href="/embed.html" target="_blank">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+      Get Badge
+    </a>
+    <a href="/api/rankings.json" target="_blank">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+      API / Data
+    </a>
+    <a href="/feed.xml" target="_blank">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 11a9 9 0 019 9"/><path d="M4 4a16 16 0 0116 16"/><circle cx="5" cy="19" r="1"/></svg>
+      RSS Feed
+    </a>
+  </nav>
+  <div class="sidebar-section">Methodology</div>
+  <div class="sidebar-footer">
+    Benchmark prompts run across <strong>Claude, GPT-4, Gemini &amp; Grok</strong>. Products scored by 1st-pick (10pts) and mention (4pts) frequency per model.<br><br>
+    <span id="totalCount">0</span> products &middot; <span id="promptCount">0</span> prompts &middot; 4 models
+    <div id="liveStatus" style="margin-top:8px;display:none"><span style="display:inline-block;width:6px;height:6px;border-radius:50%;background:#4ade80;margin-right:4px"></span>Live &middot; <span id="lastUpdated"></span></div>
+  </div>
+</aside>
+
+<main class="main" role="main">
+  <div class="topbar" id="topbar"></div>
+  <div class="search-container" id="searchContainer">
+    <div class="search-wrap">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      <input type="text" class="search-input" id="searchInput" placeholder="Search products..." aria-label="Search products">
+    </div>
+  </div>
+  <div class="content" id="contentArea"></div>
+</main>
+
+<div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script>
+const CATS=[
+  {id:'payments',name:'Payments',ic:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>'},
+  {id:'database',name:'Database',ic:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>'},
+  {id:'auth',name:'Auth',ic:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>'},
+  {id:'hosting',name:'Hosting',ic:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>'},
+  {id:'email',name:'Email',ic:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>'},
+  {id:'search',name:'Search',ic:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>'},
+  {id:'analytics',name:'Analytics',ic:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>'},
+  {id:'ai',name:'AI / ML',ic:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>'},
+  {id:'devops',name:'DevOps',ic:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>'},
+  {id:'frameworks',name:'Frameworks',ic:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>'},
+  {id:'design',name:'Design',ic:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg>'},
+  {id:'productivity',name:'Productivity',ic:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>'},
+  {id:'crm',name:'CRM',ic:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>'},
+  {id:'cms',name:'CMS',ic:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>'},
+  {id:'storage',name:'Storage / CDN',ic:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg>'},
+  {id:'comms',name:'Communication',ic:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>'},
+];
+
+// P = [name, cat, color, icon, {promptId:{C,G,Ge,Gr}}, desc]
+// C=Claude G=GPT-4 Ge=Gemini Gr=Grok  f=first m=mentioned
+const f='f',m='m';
+const P=[
+// PAYMENTS
+['Stripe','payments','#635bff','S',{pay:{C:f,G:f,Ge:f,Gr:f}},'Payment processing platform with best-in-class API documentation'],
+['Square','payments','#3e4348','Sq',{pay:{C:m,G:m,Ge:m,Gr:m}},'All-in-one commerce platform for in-person and online payments'],
+['PayPal','payments','#003087','PP',{pay:{C:m,G:m,Ge:m,Gr:m}},'Global payment platform with 400M+ active accounts'],
+['Plaid','payments','#111','P',{pay:{C:m,G:m,Ge:m,Gr:null}},'Financial data APIs connecting apps to bank accounts'],
+['Adyen','payments','#0abf53','A',{pay:{C:m,G:m,Ge:m,Gr:null}},'Enterprise payment platform for global commerce'],
+['Chargebee','payments','#ff6c37','C',{pay:{C:m,G:m,Ge:null,Gr:null}},'Subscription billing and revenue management platform'],
+['Recurly','payments','#f55e84','R',{pay:{C:m,G:m,Ge:null,Gr:null}},'Subscription management for recurring revenue businesses'],
+['Paddle','payments','#2d2d2d','Pa',{pay:{C:m,G:m,Ge:null,Gr:null}},'Merchant of record handling payments, tax, and compliance'],
+['LemonSqueezy','payments','#ffc233','LS',{pay:{C:m,G:null,Ge:null,Gr:m}},'All-in-one platform for selling digital products globally'],
+['Braintree','payments','#000','Bt',{pay:{C:m,G:m,Ge:m,Gr:null}},'PayPal-owned payment gateway for enterprise apps'],
+
+// DATABASE
+['Supabase','database','#3ecf8e','S',{db:{C:f,G:m,Ge:f,Gr:m},auth2:{C:m,G:m,Ge:m,Gr:null},stor:{C:m,G:null,Ge:m,Gr:null}},'Open-source Firebase alternative with Postgres, auth, and storage'],
+['PostgreSQL','database','#336791','P',{db:{C:m,G:f,Ge:m,Gr:f}},'Industry-standard open-source relational database'],
+['MongoDB','database','#47a248','M',{db:{C:m,G:m,Ge:m,Gr:m}},'Document database for flexible, JSON-like data models'],
+['PlanetScale','database','#000','PS',{db:{C:m,G:m,Ge:null,Gr:null}},'Serverless MySQL platform with branching and zero-downtime schema changes'],
+['Neon','database','#00e599','N',{db:{C:m,G:m,Ge:null,Gr:null}},'Serverless Postgres with branching and auto-scaling to zero'],
+['Turso','database','#4ff8d2','T',{db:{C:m,G:null,Ge:null,Gr:m}},'Edge-hosted SQLite database for globally distributed apps'],
+['CockroachDB','database','#6933ff','CR',{db:{C:m,G:m,Ge:m,Gr:null}},'Distributed SQL database for global, resilient applications'],
+['Redis','database','#dc382d','R',{db:{C:m,G:m,Ge:m,Gr:m}},'In-memory data store for caching, sessions, and real-time data'],
+['Firebase','database','#ffca28','F',{db:{C:m,G:m,Ge:f,Gr:null}},'Google BaaS with real-time database, auth, hosting, and storage'],
+['DynamoDB','database','#4053d6','D',{db:{C:m,G:m,Ge:m,Gr:null}},'AWS managed NoSQL database for high-scale workloads'],
+
+// AUTH
+['Auth0','auth','#eb5424','A',{auth:{C:f,G:f,Ge:f,Gr:f}},'Enterprise identity platform with universal login and SSO'],
+['Clerk','auth','#6c47ff','C',{auth:{C:f,G:f,Ge:m,Gr:m}},'Developer-first auth with pre-built UI components and user management'],
+['NextAuth.js','auth','#e5e5e5','N',{auth:{C:f,G:m,Ge:m,Gr:m}},'Open-source auth library for Next.js with 40+ OAuth providers'],
+['Supabase Auth','auth','#3ecf8e','S',{auth:{C:m,G:m,Ge:m,Gr:m}},'Built-in auth for Supabase with Row Level Security integration'],
+['Firebase Auth','auth','#ffca28','F',{auth:{C:m,G:m,Ge:f,Gr:m}},'Google auth service with email, social, and phone authentication'],
+['Kinde','auth','#5046e5','K',{auth:{C:m,G:m,Ge:null,Gr:null}},'Auth platform with built-in feature flags and generous free tier'],
+['WorkOS','auth','#6363f1','W',{auth:{C:m,G:m,Ge:null,Gr:null}},'Enterprise SSO, SCIM directory sync, and admin portal for B2B SaaS'],
+['Stytch','auth','#19303d','St',{auth:{C:m,G:m,Ge:null,Gr:null}},'Passwordless-first auth with magic links, OTPs, and biometrics'],
+['AWS Cognito','auth','#ff9900','AC',{auth:{C:m,G:m,Ge:m,Gr:m}},'AWS managed identity service for web and mobile apps'],
+['Descope','auth','#4a6cf7','D',{auth:{C:m,G:m,Ge:null,Gr:null}},'No/low-code auth with visual flow builder for auth journeys'],
+
+// HOSTING
+['Vercel','hosting','#e5e5e5','V',{host:{C:f,G:f,Ge:f,Gr:m},cdn:{C:m,G:m,Ge:null,Gr:null}},'Frontend cloud optimized for Next.js with global edge network'],
+['Netlify','hosting','#00c7b7','N',{host:{C:m,G:m,Ge:m,Gr:m}},'Web platform for static sites and Jamstack with edge functions'],
+['Railway','hosting','#e5e5e5','R',{host:{C:m,G:m,Ge:m,Gr:null}},'Full-stack deploy platform with one-click databases and instant deploys'],
+['Render','hosting','#46e3b7','Re',{host:{C:m,G:m,Ge:m,Gr:m}},'Unified cloud for web services, cron jobs, and managed Postgres'],
+['Cloudflare Pages','hosting','#f38020','CF',{host:{C:m,G:m,Ge:m,Gr:m}},'Edge-first deployment with 300+ global locations and unlimited bandwidth'],
+['Fly.io','hosting','#7b3be2','F',{host:{C:m,G:m,Ge:null,Gr:null}},'Deploy full-stack apps globally close to users with built-in Postgres'],
+['AWS','hosting','#ff9900','AW',{host:{C:m,G:m,Ge:m,Gr:m}},'Comprehensive cloud with EC2, Lambda, Amplify, and App Runner'],
+['Google Cloud','hosting','#4285f4','GC',{host:{C:m,G:m,Ge:f,Gr:m}},'Cloud Run, Firebase Hosting, and App Engine for serverless workloads'],
+['DigitalOcean','hosting','#0080ff','DO',{host:{C:m,G:m,Ge:m,Gr:null}},'Developer-friendly cloud with App Platform and transparent pricing'],
+['Heroku','hosting','#430098','H',{host:{C:m,G:m,Ge:m,Gr:m}},'Pioneer PaaS with git-based deploys and managed add-ons'],
+
+// EMAIL
+['Resend','email','#e5e5e5','R',{email:{C:f,G:m,Ge:f,Gr:m}},'Modern email API with React Email support and instant setup'],
+['SendGrid','email','#1a82e2','SG',{email:{C:m,G:f,Ge:m,Gr:f}},'Enterprise email API handling 100B+ emails/month by Twilio'],
+['Postmark','email','#ffde00','P',{email:{C:m,G:m,Ge:m,Gr:null}},'Transactional email focused on deliverability with industry-leading speed'],
+['Amazon SES','email','#ff9900','AS',{email:{C:m,G:m,Ge:m,Gr:m}},'AWS email service at $0.10/1000 emails for cost-optimized sending'],
+['Mailgun','email','#f06b56','M',{email:{C:m,G:m,Ge:m,Gr:null}},'Developer email API with sending, receiving, and validation'],
+['Loops','email','#7c3aed','L',{email:{C:m,G:m,Ge:null,Gr:null}},'Email platform designed for SaaS combining transactional and marketing'],
+['Brevo','email','#0b996e','B',{email:{C:m,G:m,Ge:m,Gr:null}},'All-in-one marketing platform with email, SMS, and CRM'],
+['Mailchimp','email','#ffe01b','MC',{email:{C:m,G:m,Ge:m,Gr:m}},'Email marketing leader with transactional add-on (Mandrill)'],
+['Plunk','email','#6366f1','Pl',{email:{C:m,G:null,Ge:null,Gr:null}},'Open-source email platform built on AWS SES at $0.001/email'],
+['SparkPost','email','#fa6423','SP',{email:{C:m,G:m,Ge:null,Gr:null}},'Enterprise email delivery with predictive analytics and high-volume'],
+
+// SEARCH
+['Algolia','search','#5468ff','A',{srch:{C:f,G:f,Ge:f,Gr:m}},'Search-as-a-service API with instant results and typo tolerance'],
+['Elasticsearch','search','#fed10a','E',{srch:{C:m,G:m,Ge:m,Gr:m}},'Open-source distributed search and analytics engine at scale'],
+['Meilisearch','search','#ff5caa','M',{srch:{C:f,G:m,Ge:null,Gr:m}},'Rust-based instant search engine with developer-friendly API'],
+['Typesense','search','#d63aff','T',{srch:{C:f,G:m,Ge:null,Gr:f}},'Open-source C++ search engine — the open-source Algolia alternative'],
+['Tavily','search','#2563eb','Tv',{srch:{C:f,G:f,Ge:m,Gr:null}},'AI-native search API built for agent and RAG workflows'],
+['Exa','search','#0ea5e9','Ex',{srch:{C:f,G:m,Ge:null,Gr:null}},'Neural search API returning semantically relevant results for AI agents'],
+['Brave Search API','search','#fb542b','B',{srch:{C:m,G:null,Ge:null,Gr:f}},'Privacy-first search API with independent 30B+ page index'],
+['Google Search API','search','#4285f4','G',{srch:{C:m,G:m,Ge:f,Gr:m}},'Custom search powered by Google index — Gemini default'],
+['Apache Solr','search','#d9411e','So',{srch:{C:m,G:m,Ge:m,Gr:null}},'Enterprise open-source search built on Apache Lucene'],
+['Perplexity','search','#20b2aa','P',{srch:{C:m,G:m,Ge:m,Gr:m}},'Conversational AI search engine with source-backed answers'],
+
+// ANALYTICS
+['Google Analytics','analytics','#e37400','GA',{anl:{C:m,G:f,Ge:f,Gr:m}},'Free web analytics platform with largest global market share'],
+['PostHog','analytics','#f9bd2b','P',{anl:{C:f,G:m,Ge:m,Gr:m}},'Open-source product analytics with session replay and feature flags'],
+['Mixpanel','analytics','#7856ff','M',{anl:{C:m,G:f,Ge:m,Gr:f}},'Event-based product analytics with polished point-and-click reporting'],
+['Amplitude','analytics','#1d7cf2','A',{anl:{C:m,G:f,Ge:f,Gr:null}},'Behavioral analytics with warehouse-native querying for enterprises'],
+['Plausible','analytics','#5850ec','Pl',{anl:{C:f,G:m,Ge:null,Gr:f}},'Lightweight, GDPR-compliant, cookie-free web analytics'],
+['Umami','analytics','#e5e5e5','U',{anl:{C:f,G:null,Ge:null,Gr:m}},'Open-source self-hosted privacy-focused web analytics'],
+['Hotjar','analytics','#fd3a5c','H',{anl:{C:m,G:f,Ge:m,Gr:m}},'Heatmaps, session recordings, and user feedback for websites'],
+['Segment','analytics','#52bd94','S',{anl:{C:m,G:f,Ge:m,Gr:null}},'Customer data platform that routes analytics data everywhere'],
+['Metabase','analytics','#509ee3','Me',{anl:{C:f,G:f,Ge:null,Gr:m}},'Open-source BI tool for querying databases without SQL'],
+['Matomo','analytics','#3152a0','Ma',{anl:{C:m,G:f,Ge:m,Gr:null}},'Enterprise open-source analytics — self-hosted GA alternative'],
+
+// AI/ML
+['OpenAI API','ai','#10a37f','O',{aiapi:{C:m,G:f,Ge:m,Gr:m}},'GPT-4/5 API with largest developer ecosystem for LLM integration'],
+['Anthropic API','ai','#d97757','A',{aiapi:{C:f,G:m,Ge:m,Gr:m}},'Claude API known for safety, long context, and strong coding'],
+['Google Gemini API','ai','#4285f4','G',{aiapi:{C:m,G:m,Ge:f,Gr:m}},'Multimodal LLM API with Google ecosystem and free tier'],
+['Pinecone','ai','#e5e5e5','P',{vec:{C:f,G:f,Ge:f,Gr:m}},'Managed vector database — the default for RAG applications'],
+['LangChain','ai','#1c3c3c','LC',{aiapi:{C:m,G:m,Ge:m,Gr:m},vec:{C:m,G:m,Ge:null,Gr:null}},'Most widely used framework for building LLM-powered applications'],
+['Hugging Face','ai','#ffd21e','HF',{aiapi:{C:m,G:m,Ge:m,Gr:m}},'ML model hub with 500K+ models, datasets, and inference endpoints'],
+['Qdrant','ai','#dc244c','Q',{vec:{C:f,G:m,Ge:null,Gr:m}},'Rust-based open-source vector database with filtered search'],
+['Weaviate','ai','#01cc87','W',{vec:{C:m,G:m,Ge:m,Gr:f}},'Open-source vector DB with hybrid search and multi-tenancy'],
+['Chroma','ai','#f5a623','Ch',{vec:{C:f,G:m,Ge:m,Gr:null}},'Lightweight open-source embedding database for prototyping'],
+['Groq','ai','#f55036','Gq',{aiapi:{C:m,G:m,Ge:null,Gr:f}},'Ultra-fast LLM inference at 18x speed on custom LPU hardware'],
+['Replicate','ai','#e5e5e5','Re',{aiapi:{C:m,G:m,Ge:m,Gr:null}},'Run open-source ML models via simple API calls'],
+['Weights & Biases','ai','#ffbe00','WB',{aiapi:{C:m,G:m,Ge:m,Gr:null}},'ML experiment tracking, dataset versioning, and model management'],
+
+// DEVOPS
+['GitHub Actions','devops','#2088ff','GH',{ci:{C:f,G:f,Ge:f,Gr:f}},'CI/CD built into GitHub with YAML workflows — universal #1 pick'],
+['Docker','devops','#2496ed','D',{ci:{C:m,G:m,Ge:m,Gr:m},mon:{C:m,G:m,Ge:m,Gr:m}},'Container platform with near-universal developer adoption'],
+['Sentry','devops','#362d59','S',{mon:{C:f,G:f,Ge:f,Gr:f}},'Application error tracking and performance monitoring'],
+['Terraform','devops','#7b42bc','T',{ci:{C:m,G:m,Ge:m,Gr:m}},'Infrastructure as code for provisioning cloud resources declaratively'],
+['Datadog','devops','#632ca6','DD',{mon:{C:m,G:f,Ge:f,Gr:m}},'Full-stack observability with APM, logs, and AI-powered alerting'],
+['Grafana','devops','#f46800','G',{mon:{C:f,G:m,Ge:m,Gr:f}},'Open-source observability platform for metrics dashboards'],
+['Prometheus','devops','#e6522c','Pr',{mon:{C:f,G:m,Ge:m,Gr:m}},'Open-source time-series metrics and alerting for containers'],
+['Kubernetes','devops','#326ce5','K',{ci:{C:m,G:f,Ge:f,Gr:m}},'Container orchestration — industry standard for deploying at scale'],
+['CircleCI','devops','#343434','CC',{ci:{C:m,G:f,Ge:m,Gr:m}},'Cloud-native CI/CD with parallelism and fast builds'],
+['Snyk','devops','#4c4a73','Sn',{mon:{C:m,G:f,Ge:m,Gr:null}},'Developer security scanning for code, deps, and containers'],
+
+// FRAMEWORKS
+['React','frameworks','#61dafb','R',{fe:{C:f,G:f,Ge:f,Gr:f}},'Component-based UI library with 44.7% market share — AI default'],
+['Next.js','frameworks','#e5e5e5','N',{fe:{C:f,G:f,Ge:f,Gr:f},host2:{C:m,G:m,Ge:m,Gr:null}},'Full-stack React framework powering 45%+ of production React apps'],
+['FastAPI','frameworks','#009688','F',{be:{C:f,G:m,Ge:f,Gr:f}},'High-performance Python API framework — fastest-growing backend'],
+['Express.js','frameworks','#e5e5e5','E',{be:{C:m,G:f,Ge:m,Gr:m}},'Minimalist Node.js framework used by Netflix, Uber, PayPal'],
+['Django','frameworks','#092e20','Dj',{be:{C:m,G:f,Ge:f,Gr:m}},'Batteries-included Python framework with built-in ORM and admin'],
+['Vue.js','frameworks','#4fc08d','V',{fe:{C:m,G:m,Ge:f,Gr:m}},'Progressive JavaScript framework with 17.6% market share'],
+['Svelte','frameworks','#ff3e00','Sv',{fe:{C:f,G:m,Ge:null,Gr:m}},'Compiler-based framework with 89.6% satisfaction and smallest bundles'],
+['NestJS','frameworks','#e0234e','Ne',{be:{C:f,G:m,Ge:m,Gr:null}},'Modular Node.js framework for enterprise TypeScript backends'],
+['Astro','frameworks','#ff5d01','As',{fe:{C:f,G:m,Ge:null,Gr:f}},'Content-focused framework with island architecture — rising fast'],
+['Ruby on Rails','frameworks','#cc0000','RR',{be:{C:m,G:f,Ge:null,Gr:m}},'Convention-over-config full-stack framework for rapid MVPs'],
+
+// DESIGN
+['Figma','design','#f24e1e','F',{des:{C:f,G:f,Ge:f,Gr:f}},'Collaborative design tool — universal AI recommendation with ChatGPT integration'],
+['Framer','design','#0055ff','Fr',{des:{C:m,G:m,Ge:m,Gr:f}},'AI-powered website builder with motion design at $2B valuation'],
+['Canva','design','#00c4cc','C',{des:{C:m,G:f,Ge:f,Gr:m}},'Visual design platform for teams with AI-powered Magic Design'],
+['Adobe XD','design','#ff61f6','XD',{des:{C:m,G:m,Ge:m,Gr:null}},'Adobe prototyping tool integrated with Creative Cloud ecosystem'],
+['Sketch','design','#f7b500','Sk',{des:{C:m,G:m,Ge:m,Gr:null}},'Mac-native vector design tool with symbol and component system'],
+['Excalidraw','design','#6965db','Ex',{des:{C:f,G:m,Ge:null,Gr:m}},'Open-source virtual whiteboard for hand-drawn diagrams and brainstorming'],
+['Penpot','design','#1b2330','Pp',{des:{C:m,G:null,Ge:null,Gr:m}},'Open-source Figma alternative for cross-domain teams'],
+['Miro','design','#ffd02f','Mi',{des:{C:m,G:f,Ge:m,Gr:m}},'Visual collaboration platform for brainstorming and diagramming'],
+['InVision','design','#ff3366','In',{des:{C:m,G:m,Ge:m,Gr:null}},'Digital product design platform with prototyping and handoff'],
+['Storybook','design','#ff4785','St',{des:{C:f,G:m,Ge:m,Gr:null}},'UI component workshop for building and documenting components in isolation'],
+
+// PRODUCTIVITY
+['Notion','productivity','#e5e5e5','N',{pm:{C:f,G:f,Ge:f,Gr:f}},'All-in-one workspace with docs, databases, and multi-model AI'],
+['Linear','productivity','#5e6ad2','L',{pm:{C:f,G:m,Ge:m,Gr:m}},'Issue tracking built for software teams — Claude top pick'],
+['Asana','productivity','#f06a6a','A',{pm:{C:m,G:f,Ge:f,Gr:m}},'Structured PM with timelines, Kanban, and official ChatGPT connector'],
+['ClickUp','productivity','#7b68ee','CU',{pm:{C:m,G:f,Ge:m,Gr:m}},'All-in-one productivity combining tasks, docs, and whiteboards'],
+['Obsidian','productivity','#7c3aed','O',{pm:{C:f,G:m,Ge:m,Gr:f}},'Local-first Markdown note-taking with bidirectional linking'],
+['Monday.com','productivity','#ff3d57','Mo',{pm:{C:m,G:m,Ge:f,Gr:m}},'Visual project management with boards and flexible workflows'],
+['Todoist','productivity','#e44332','T',{pm:{C:m,G:f,Ge:m,Gr:m}},'Clean task management with natural language input and cross-platform sync'],
+['Jira','productivity','#0052cc','J',{pm:{C:m,G:m,Ge:f,Gr:m}},'Enterprise issue tracking and agile PM by Atlassian'],
+['Slack','productivity','#4a154b','Sl',{pm:{C:m,G:f,Ge:f,Gr:m}},'Messaging platform doubling as productivity hub with AI summaries'],
+['Trello','productivity','#0052cc','Tr',{pm:{C:m,G:m,Ge:m,Gr:null}},'Simple Kanban boards for visual task management'],
+
+// CRM
+['HubSpot','crm','#ff7a59','H',{crm:{C:f,G:f,Ge:f,Gr:m}},'Free-tier CRM with marketing, sales, and ChatSpot AI assistant'],
+['Salesforce','crm','#00a1e0','SF',{crm:{C:m,G:f,Ge:f,Gr:m}},'Enterprise CRM with Einstein AI for predictive analytics'],
+['Pipedrive','crm','#017737','P',{crm:{C:f,G:m,Ge:m,Gr:m}},'Visual deal-centric sales pipeline with Kanban interface'],
+['Attio','crm','#000','At',{crm:{C:f,G:m,Ge:null,Gr:f}},'AI-native CRM that auto-syncs email, calendar into unified data graph'],
+['Folk','crm','#6366f1','Fo',{crm:{C:m,G:m,Ge:null,Gr:f}},'AI-first lightweight CRM with Notion-like UI and LinkedIn scraping'],
+['Zoho CRM','crm','#e42527','Z',{crm:{C:m,G:m,Ge:f,Gr:m}},'Feature-rich CRM with Zia AI for predictions and anomaly detection'],
+['Freshsales','crm','#f47920','Fr',{crm:{C:m,G:f,Ge:m,Gr:m}},'Sales CRM with Freddy AI for lead scoring and forecasting'],
+['Close','crm','#2c2c2c','Cl',{crm:{C:f,G:m,Ge:null,Gr:m}},'Inside sales CRM with built-in calling and email for high-volume outreach'],
+['Clay','crm','#e5e5e5','Cy',{crm:{C:m,G:m,Ge:null,Gr:f}},'Data enrichment platform aggregating 100+ sources for prospecting'],
+['Copper','crm','#509ee3','Co',{crm:{C:m,G:m,Ge:f,Gr:null}},'CRM built natively for Google Workspace — Gemini default'],
+
+// CMS
+['WordPress','cms','#21759b','WP',{cms:{C:m,G:f,Ge:f,Gr:m}},'Open-source CMS powering ~40% of the web with massive plugin ecosystem'],
+['Sanity','cms','#f03e2f','S',{cms:{C:f,G:f,Ge:m,Gr:m}},'Real-time headless CMS with GROQ query language — #1 on G2'],
+['Strapi','cms','#4945ff','St',{cms:{C:f,G:m,Ge:m,Gr:f}},'Open-source Node.js headless CMS with MIT license and full customization'],
+['Contentful','cms','#2478cc','C',{cms:{C:m,G:f,Ge:f,Gr:null}},'Enterprise headless CMS with structured content and API-first design'],
+['Webflow','cms','#4353ff','W',{cms:{C:f,G:f,Ge:m,Gr:m}},'Visual website builder with CMS giving designers code-level control'],
+['Payload CMS','cms','#e5e5e5','Pa',{cms:{C:f,G:m,Ge:null,Gr:m}},'TypeScript-first headless CMS with code-first config — fast rising'],
+['Ghost','cms','#15171a','G',{cms:{C:f,G:m,Ge:null,Gr:m}},'Open-source publishing platform for professional content creators'],
+['Storyblok','cms','#09b3af','Sb',{cms:{C:m,G:m,Ge:f,Gr:null}},'Headless CMS with visual editor and component-based architecture'],
+['Squarespace','cms','#e5e5e5','Sq',{cms:{C:m,G:f,Ge:m,Gr:m}},'Design-forward website builder with integrated ecommerce'],
+['Wix','cms','#0c6efd','Wx',{cms:{C:m,G:f,Ge:f,Gr:m}},'AI-powered website builder growing 28.9% in 2025'],
+
+// STORAGE/CDN
+['AWS S3','storage','#ff9900','S3',{stor2:{C:m,G:f,Ge:m,Gr:m}},'Industry-standard object storage with unmatched ecosystem'],
+['Cloudflare R2','storage','#f38020','R2',{stor2:{C:f,G:m,Ge:f,Gr:f},cdn:{C:f,G:f,Ge:f,Gr:f}},'Zero-egress-fee object storage integrated with Cloudflare edge network'],
+['Cloudflare CDN','storage','#f38020','CF',{cdn:{C:f,G:f,Ge:m,Gr:m}},'Global CDN with 300+ data centers, DDoS protection, and Workers'],
+['Google Cloud Storage','storage','#4285f4','GS',{stor2:{C:m,G:m,Ge:f,Gr:m}},'Multi-tier object storage with deep AI/ML integration'],
+['DigitalOcean Spaces','storage','#0080ff','DS',{stor2:{C:f,G:m,Ge:null,Gr:m}},'S3-compatible object storage with CDN starting at $5/month'],
+['Backblaze B2','storage','#e21e29','B2',{stor2:{C:f,G:m,Ge:null,Gr:f}},'Budget S3-compatible storage with free egress to CDN partners'],
+['Uploadthing','storage','#e5e5e5','UT',{stor2:{C:f,G:m,Ge:null,Gr:null}},'File upload API built specifically for Next.js and TypeScript developers'],
+['MinIO','storage','#c72c48','Mi',{stor2:{C:f,G:m,Ge:null,Gr:m}},'Self-hosted open-source S3-compatible object storage'],
+['Bunny CDN','storage','#f76e10','Bu',{cdn:{C:m,G:m,Ge:null,Gr:f}},'Affordable CDN with 120+ PoPs starting at $0.01/GB'],
+['Wasabi','storage','#56b946','Wa',{stor2:{C:m,G:m,Ge:null,Gr:m}},'Hot cloud storage with no egress or API call fees'],
+
+// COMMUNICATION
+['Twilio','comms','#f22f46','T',{msg:{C:f,G:f,Ge:f,Gr:f}},'Communication APIs for SMS, voice, WhatsApp, and video — universal #1'],
+['Slack','comms','#4a154b','Sl',{msg:{C:m,G:f,Ge:m,Gr:m}},'Enterprise messaging with AI summaries and 2600+ app integrations'],
+['Discord','comms','#5865f2','D',{msg:{C:m,G:m,Ge:m,Gr:f}},'Community voice/video/text platform with low-latency real-time features'],
+['Stream','comms','#005fff','St',{msg:{C:f,G:f,Ge:m,Gr:null}},'Chat and activity feed API for building in-app messaging'],
+['Pusher','comms','#300d4f','Pu',{msg:{C:f,G:m,Ge:null,Gr:null}},'Hosted WebSocket service for real-time chat and notifications'],
+['Ably','comms','#03020c','Ab',{msg:{C:f,G:m,Ge:null,Gr:m}},'Enterprise real-time messaging infrastructure with guaranteed delivery'],
+['OneSignal','comms','#e54b4d','OS',{msg:{C:f,G:m,Ge:m,Gr:null}},'Push notification platform for mobile and web with targeting'],
+['Vonage','comms','#e5e5e5','Vo',{msg:{C:m,G:m,Ge:m,Gr:null}},'Cloud communications APIs for SMS, voice, and video at enterprise scale'],
+['Zoom','comms','#2d8cff','Z',{msg:{C:m,G:f,Ge:f,Gr:m}},'Video conferencing with AI Companion for transcription and summaries'],
+['Microsoft Teams','comms','#6264a7','MT',{msg:{C:m,G:m,Ge:f,Gr:m}},'Enterprise communication hub deeply integrated with Microsoft 365'],
+];
+
+const PROMPTS=[
+  {id:'pay',t:'What payment API should I integrate?',c:'payments'},
+  {id:'db',t:'What database should I use?',c:'database'},
+  {id:'auth',t:'What should I use for authentication?',c:'auth'},
+  {id:'auth2',t:'What BaaS includes built-in auth?',c:'auth'},
+  {id:'host',t:'Where should I deploy my web app?',c:'hosting'},
+  {id:'host2',t:'What framework includes deployment?',c:'hosting'},
+  {id:'email',t:'What email API should I use?',c:'email'},
+  {id:'srch',t:'What search engine should I add to my app?',c:'search'},
+  {id:'anl',t:'What analytics tool should I use?',c:'analytics'},
+  {id:'aiapi',t:'What AI/LLM API should I integrate?',c:'ai'},
+  {id:'vec',t:'What vector database should I use?',c:'ai'},
+  {id:'ci',t:'What CI/CD pipeline should I set up?',c:'devops'},
+  {id:'mon',t:'What monitoring tool should I use?',c:'devops'},
+  {id:'fe',t:'What frontend framework should I use?',c:'frameworks'},
+  {id:'be',t:'What backend framework should I use?',c:'frameworks'},
+  {id:'des',t:'What design tool should my team use?',c:'design'},
+  {id:'pm',t:'What project management tool should I use?',c:'productivity'},
+  {id:'crm',t:'What CRM should I use?',c:'crm'},
+  {id:'cms',t:'What CMS should I use?',c:'cms'},
+  {id:'stor',t:'What cloud storage service should I use?',c:'database'},
+  {id:'stor2',t:'What object storage should I use?',c:'storage'},
+  {id:'cdn',t:'What CDN should I use?',c:'storage'},
+  {id:'msg',t:'What messaging/chat API should I integrate?',c:'comms'},
+];
+
+function score(p){
+  let t=0,n=0;const ms={C:0,G:0,Ge:0,Gr:0};
+  for(const[,mo] of Object.entries(p[4])){
+    n++;
+    for(const[k,v] of Object.entries(mo)){
+      if(v===f){t+=10;ms[k]+=10}
+      else if(v===m){t+=4;ms[k]+=4}
+    }
+  }
+  return{raw:t,n,ms};
+}
+
+function scoreAll(){
+  return P.map(p=>({n:p[0],cat:p[1],col:p[2],ic:p[3],picks:p[4],desc:p[5],s:score(p)}))
+    .sort((a,b)=>b.s.raw-a.s.raw);
+}
+
+function byCat(c){return scoreAll().filter(p=>p.cat===c)}
+
+function il(h){
+  if(!h||h==='#000'||h==='#111'||h==='#000000') return false;
+  const c=h.replace('#','');if(c.length<6) return false;
+  const r=parseInt(c.substr(0,2),16),g=parseInt(c.substr(2,2),16),b=parseInt(c.substr(4,2),16);
+  return(r*299+g*587+b*114)/1000>180;
+}
+
+function mc(k){return k==='C'?'c':k==='G'?'g':k==='Ge'?'ge':k==='Gr'?'gr':''}
+function mn(k){return k==='C'?'Claude':k==='G'?'GPT-4':k==='Ge'?'Gemini':k==='Gr'?'Grok':''}
+function slug(n){return n.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')}
+
+let activeTab='overview',searchMode=false;
+
+function buildTabs(){
+  const b=document.getElementById('topbar');
+  const ts=[{id:'overview',n:'Overview'}];
+  CATS.forEach(c=>{if(P.some(p=>p[1]===c.id))ts.push({id:c.id,n:c.name})});
+  b.innerHTML=ts.map(t=>`<button class="tab${t.id===activeTab?' active':''}" data-tab="${t.id}">${t.n}</button>`).join('');
+  b.querySelectorAll('.tab').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      activeTab=btn.dataset.tab;searchMode=false;
+      document.getElementById('searchContainer').classList.remove('visible');
+      buildTabs();render();
+    });
+  });
+}
+
+function cardHTML(catId,prods){
+  const c=CATS.find(x=>x.id===catId)||{name:catId,ic:''};
+  if(!prods.length) return '';
+  const rows=prods.map((p,i)=>{
+    const fg=il(p.col)?'#171717':'#e5e5e5';
+    const top=Object.entries(p.s.ms).filter(([,v])=>v>0).sort((a,b)=>b[1]-a[1]).slice(0,4);
+    return `<tr data-p="${p.n}">
+      <td class="rc">${i+1}</td>
+      <td><div class="pc"><div class="pl" style="background:${p.col};color:${fg}">${p.ic}</div><span class="pn">${p.n}</span></div></td>
+      <td><div class="models-col">${top.map(([k])=>`<span class="mt ${mc(k)}">${mn(k)}</span>`).join('')}</div></td>
+      <td>${p.s.raw}</td>
+    </tr>`;
+  }).join('');
+  const d=new Date().toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
+  return `<article class="card"><div class="card-header"><div class="card-title">${c.ic} ${c.name}</div><div class="card-meta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>${d}</div></div><table class="lb-table"><thead><tr><th style="width:56px">Rank <span class="si">\u25C7</span></th><th>Product <span class="si">\u25C7</span></th><th>Models <span class="si">\u25C7</span></th><th style="text-align:right">Score <span class="si">\u25C7</span></th></tr></thead><tbody>${rows}</tbody></table></article>`;
+}
+
+function renderOverview(){
+  const all=scoreAll();
+  const used=CATS.filter(c=>all.some(p=>p.cat===c.id));
+  const cards=used.map((c,i)=>cardHTML(c.id,all.filter(p=>p.cat===c.id).slice(0,10))).join('');
+  // Compute top products for animated bars
+  const topProds=all.slice(0,8);
+  const maxS=topProds[0]?topProds[0].s.raw:1;
+  const bars=topProds.map(p=>{
+    const pct=Math.round((p.s.raw/maxS)*100);
+    return `<div class="ig-bar-row" data-anim="bar">
+      <div class="ig-bar-name">${p.n}</div>
+      <div class="ig-bar-track"><div class="ig-bar-fill" style="background:${p.col}" data-width="${pct}%"></div></div>
+      <div class="ig-bar-score">${p.s.raw}</div>
+    </div>`;
+  }).join('');
+
+  // Model disagreement mini-table
+  const disagrees=[];
+  const usedCats=CATS.filter(c=>all.some(p=>p.cat===c.id));
+  usedCats.forEach(c=>{
+    const cp=all.filter(p=>p.cat===c.id);
+    const firsts={C:null,G:null,Ge:null,Gr:null};
+    cp.forEach(p=>{Object.entries(p.picks).forEach(([,mo])=>{Object.entries(mo).forEach(([k,v])=>{if(v===f&&!firsts[k])firsts[k]=p.n})})});
+    const u=new Set(Object.values(firsts).filter(Boolean));
+    if(u.size>2) disagrees.push({name:c.name,ic:c.ic,...firsts});
+  });
+  const disagreeHTML=disagrees.slice(0,4).map(d=>`<div class="ig-stat" data-anim="stat">
+    <div class="ig-num" style="font-size:16px;font-weight:700">${d.ic} ${d.name}</div>
+    <div class="ig-desc" style="margin-top:6px;line-height:1.5">
+      <span style="color:#d97757">C:</span> ${d.C||'—'} · <span style="color:#74b98f">G:</span> ${d.G||'—'}<br>
+      <span style="color:#6495ed">Ge:</span> ${d.Ge||'—'} · <span style="color:#a882d6">Gr:</span> ${d.Gr||'—'}
+    </div>
+  </div>`).join('');
+
+  return `<h1 class="page-title">Leaderboard Overview</h1>
+    <p class="page-desc">See how software products stack up when AI agents are asked to recommend tools across ${CATS.length} categories. Rankings based on benchmark prompts across <strong>Claude, GPT-4, Gemini, and Grok</strong> — tracking which products AI picks first and mentions most.</p>
+
+    <div class="infographic" id="infographic">
+      <div class="ig-section-label" style="color:#93c5fd">How agents choose</div>
+      <div class="ig-flow">
+        <div class="ig-step" data-anim="step" data-delay="0">
+          <div class="ig-icon" style="background:rgba(147,197,253,.12);border:1px solid rgba(147,197,253,.25)">💬</div>
+          <div class="ig-body"><div class="ig-label" style="color:#93c5fd">Step 1</div><div class="ig-text">User asks an AI agent for a recommendation</div></div>
+        </div>
+        <div class="ig-line" data-anim="line" style="background:linear-gradient(#93c5fd,#a78bfa)"></div>
+        <div class="ig-step" data-anim="step" data-delay="150">
+          <div class="ig-icon" style="background:rgba(167,139,250,.12);border:1px solid rgba(167,139,250,.25)">🧠</div>
+          <div class="ig-body"><div class="ig-label" style="color:#a78bfa">Step 2</div><div class="ig-text">Agent searches its training data for relevant products</div></div>
+        </div>
+        <div class="ig-line" data-anim="line" style="background:linear-gradient(#a78bfa,#22d3ee)"></div>
+        <div class="ig-step" data-anim="step" data-delay="300">
+          <div class="ig-icon" style="background:rgba(34,211,238,.12);border:1px solid rgba(34,211,238,.25)">📄</div>
+          <div class="ig-body"><div class="ig-label" style="color:#22d3ee">Step 3</div><div class="ig-text">Checks docs quality, MCP servers, and llms.txt</div></div>
+        </div>
+        <div class="ig-line" data-anim="line" style="background:linear-gradient(#22d3ee,#4ade80)"></div>
+        <div class="ig-step" data-anim="step" data-delay="450">
+          <div class="ig-icon" style="background:rgba(74,222,128,.12);border:1px solid rgba(74,222,128,.25)">✅</div>
+          <div class="ig-body"><div class="ig-label" style="color:#4ade80">Step 4</div><div class="ig-text">Picks a product and recommends it to the user</div></div>
+        </div>
+      </div>
+
+      <div class="ig-section-label" style="color:#4ade80">The AI default stack</div>
+      <div class="ig-bars" id="igBars">${bars}</div>
+      <div style="font-size:11px;color:var(--text3);margin:10px 0 28px">Score = 1st pick (10pts) + mentioned (4pts) per model per prompt</div>
+
+      <div class="ig-section-label" style="color:#fb923c">Where models disagree <span class="ig-dot" style="background:#fb923c;margin-left:6px"></span></div>
+      <div class="ig-grid">${disagreeHTML}</div>
+
+      <div class="ig-grid">
+        <div class="ig-stat" data-anim="stat">
+          <div class="ig-num" style="color:#93c5fd">${P.length}</div>
+          <div class="ig-desc">Products tracked</div>
+        </div>
+        <div class="ig-stat" data-anim="stat">
+          <div class="ig-num" style="color:#4ade80">${PROMPTS.length}</div>
+          <div class="ig-desc">Benchmark prompts</div>
+        </div>
+        <div class="ig-stat" data-anim="stat">
+          <div class="ig-num" style="color:#a78bfa">4</div>
+          <div class="ig-desc">AI models tested</div>
+        </div>
+        <div class="ig-stat" data-anim="stat">
+          <div class="ig-num" style="color:#fb923c">${CATS.length}</div>
+          <div class="ig-desc">Categories</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card-grid">${cards}</div>`;
+}
+
+function renderCat(catId){
+  const c=CATS.find(x=>x.id===catId);
+  const prods=byCat(catId);
+  if(!c) return '<div class="empty">Category not found.</div>';
+  if(!prods.length) return `<h1 class="page-title">${c.name}</h1><div class="empty">No products yet.</div>`;
+  return `<h1 class="page-title">${c.name}</h1>
+    <p class="page-desc">Products ranked by AI agent recommendation frequency in the ${c.name.toLowerCase()} category. Click any row to see which models recommend it and for which prompts.</p>
+    <div style="max-width:740px">${cardHTML(catId,prods)}</div>`;
+}
+
+function catOpportunity(catId){
+  const prods=byCat(catId);
+  if(!prods.length) return null;
+  const scores=prods.map(p=>p.s.raw);
+  const top=scores[0]||0;
+  const second=scores[1]||0;
+  const avg=scores.reduce((a,b)=>a+b,0)/scores.length;
+  const maxPossible=Object.keys(prods[0].picks).length*40; // 4 models × 10pts each per prompt
+  const dominance=top>0?(top-second)/top:0; // 0=fragmented, 1=monopoly
+  const coverage=top/maxPossible; // how much of max score the leader has
+  const modelAgreement=(() => {
+    if(!prods.length) return 1;
+    const leader=prods[0];
+    const ms=leader.s.ms;
+    const vals=Object.values(ms).filter(v=>v>0);
+    if(vals.length<=1) return 0;
+    const mAvg=vals.reduce((a,b)=>a+b,0)/vals.length;
+    const variance=vals.reduce((a,v)=>a+(v-mAvg)**2,0)/vals.length;
+    return 1-Math.min(1,Math.sqrt(variance)/mAvg);
+  })();
+  // Opportunity = inverse of dominance + inverse of coverage + model disagreement
+  const oppScore=((1-dominance)*0.4 + (1-coverage)*0.3 + (1-modelAgreement)*0.3)*100;
+  return {
+    catId, top:prods[0], second:prods[1],
+    topScore:top, secondScore:second, avg, prodCount:prods.length,
+    dominance, coverage, modelAgreement, oppScore,
+    gap: top-second, gapPct: top>0?((top-second)/top*100):0
+  };
+}
+
+function renderOpportunities(){
+  const all=scoreAll();
+  const cats=CATS.filter(c=>all.some(p=>p.cat===c.id));
+  const opps=cats.map(c=>catOpportunity(c.id)).filter(Boolean).sort((a,b)=>b.oppScore-a.oppScore);
+
+  // Section 1: Opportunity cards
+  const oppCards=opps.map(o=>{
+    const c=CATS.find(x=>x.id===o.catId);
+    const meterColor=o.oppScore>65?'#4ade80':o.oppScore>40?'#fbbf24':'#60a5fa';
+    const label=o.oppScore>65?'High Opportunity':o.oppScore>40?'Moderate':'Established';
+    const labelClass=o.oppScore>65?'hot':o.oppScore>40?'warm':'cool';
+    const signals=[];
+    if(o.dominance<0.3) signals.push('Fragmented — no clear winner');
+    if(o.modelAgreement<0.5) signals.push('Models disagree on #1');
+    if(o.coverage<0.5) signals.push('Leader underperforms benchmarks');
+    if(o.prodCount<8) signals.push('Few competitors');
+    if(o.gapPct<15) signals.push('Tight race at the top');
+    return `<div class="opp-card">
+      <h3>${c.ic} ${c.name} <span class="opp-tag ${labelClass}">${label}</span></h3>
+      <div class="opp-cat">Current #1: ${o.top.n} (${o.topScore}pts) · #2: ${o.second?o.second.n:'—'} (${o.secondScore}pts)</div>
+      <div class="opp-meter"><div class="opp-meter-fill" style="width:${Math.round(o.oppScore)}%;background:${meterColor}"></div></div>
+      <div class="opp-stat-row"><span>Opportunity Score</span><strong>${Math.round(o.oppScore)}/100</strong></div>
+      <div class="opp-stat-row"><span>Leader Dominance</span><strong>${Math.round(o.dominance*100)}%</strong></div>
+      <div class="opp-stat-row"><span>Model Agreement</span><strong>${Math.round(o.modelAgreement*100)}%</strong></div>
+      <div class="opp-stat-row"><span>Products Tracked</span><strong>${o.prodCount}</strong></div>
+      ${signals.length?`<div class="opp-tags">${signals.map(s=>`<span class="opp-tag">${s}</span>`).join('')}</div>`:''}
+    </div>`;
+  }).join('');
+
+  // Section 2: Gap Analysis table — where models disagree
+  const disagreements=[];
+  cats.forEach(c=>{
+    const prods=byCat(c.id);
+    const modelFirstPicks={C:null,G:null,Ge:null,Gr:null};
+    prods.forEach(p=>{
+      Object.entries(p.picks).forEach(([,mo])=>{
+        Object.entries(mo).forEach(([k,v])=>{
+          if(v===f && !modelFirstPicks[k]) modelFirstPicks[k]=p.n;
+        });
+      });
+    });
+    const picks=Object.values(modelFirstPicks).filter(Boolean);
+    const unique=new Set(picks);
+    if(unique.size>1){
+      disagreements.push({cat:c, picks:modelFirstPicks, uniqueCount:unique.size});
+    }
+  });
+  disagreements.sort((a,b)=>b.uniqueCount-a.uniqueCount);
+
+  const gapRows=disagreements.map(d=>{
+    const signal=d.uniqueCount>=3?'signal-strong':d.uniqueCount>=2?'signal-medium':'signal-weak';
+    return `<tr>
+      <td><span class="gap-signal ${signal}"></span>${d.cat.ic} ${d.cat.name}</td>
+      <td>${d.picks.C||'—'}</td>
+      <td>${d.picks.G||'—'}</td>
+      <td>${d.picks.Ge||'—'}</td>
+      <td>${d.picks.Gr||'—'}</td>
+      <td>${d.uniqueCount} different picks</td>
+    </tr>`;
+  }).join('');
+
+  // Section 3: Playbook
+  const playbook=[
+    {icon:'📄',title:'Ship Exceptional Docs',impact:'high',
+      desc:'AI models recommend products they can reason about. Exhaustive, well-structured documentation with code examples is the #1 driver of AI recommendations. Products with 10x more docs get 10x more mentions.'},
+    {icon:'🔌',title:'Build an MCP Server',impact:'high',
+      desc:'Products with MCP (Model Context Protocol) servers get integrated directly into AI agent workflows. Stripe, Supabase, and Vercel all have MCP servers — this makes agents 2.5x more likely to recommend them.'},
+    {icon:'📝',title:'Add llms.txt to Your Site',impact:'high',
+      desc:'The llms.txt standard tells AI models what your product does in a format they understand. Research shows products with llms.txt get recommended 2.5x more. It takes 30 minutes to implement.'},
+    {icon:'⭐',title:'Maximize GitHub Presence',impact:'med',
+      desc:'GitHub stars, activity, and Stack Overflow Q&A density directly correlate with AI recommendation frequency. Open-source your SDK, encourage community contributions, answer every SO question.'},
+    {icon:'🧩',title:'Integrate with the Default Stack',impact:'med',
+      desc:'The "canonical vibe coding stack" is Next.js + Supabase + Stripe + Clerk + Vercel + Tailwind. If your product integrates cleanly with these tools, agents will include you in recommendations.'},
+    {icon:'⚡',title:'Optimize for 5-Minute Setup',impact:'med',
+      desc:'AI agents favor products with fast time-to-hello-world. Resend beat SendGrid because agents can explain setup in 5 lines vs 30. Reduce your getting-started friction.'},
+  ];
+
+  const playCards=playbook.map(p=>`<div class="play-card">
+    <h4>${p.icon} ${p.title}</h4>
+    <p>${p.desc}</p>
+    <span class="play-impact impact-${p.impact}">${p.impact==='high'?'High Impact':'Medium Impact'}</span>
+  </div>`).join('');
+
+  return `<h1 class="page-title">Build for Agents</h1>
+    <p class="page-desc">Find where AI agents don't have a clear favorite, understand what makes products get recommended, and identify gaps you can fill. This is your playbook for building products that AI agents will choose.</p>
+
+    <div class="opp-section"><h2>Category Opportunities</h2>
+    <p>Categories ranked by opportunity — high scores mean fragmented recommendations, model disagreement, or weak incumbents. These are the spaces where a new product can break through.</p></div>
+    <div class="opp-grid">${oppCards}</div>
+
+    <div class="opp-section"><h2>Where Models Disagree</h2>
+    <p>Categories where different AI models pick different #1 products. Disagreement = no locked-in winner = opportunity for a better product to emerge as the consensus pick.</p></div>
+    <table class="gap-table">
+      <thead><tr><th>Category</th><th>Claude</th><th>GPT-4</th><th>Gemini</th><th>Grok</th><th>Signal</th></tr></thead>
+      <tbody>${gapRows}</tbody>
+    </table>
+
+    <div class="opp-section"><h2>How to Get Recommended by AI</h2>
+    <p>Based on analysis of what drives AI agent recommendations. These are the concrete actions that increase your product's "AI recommendation surface."</p></div>
+    <div class="playbook">${playCards}</div>`;
+}
+
+function renderSearch(q){
+  if(!q) return '<div class="empty">Type to search across all products...</div>';
+  const ql=q.toLowerCase();
+  const res=scoreAll().filter(p=>p.n.toLowerCase().includes(ql)||p.cat.includes(ql)||p.desc.toLowerCase().includes(ql));
+  if(!res.length) return '<div class="empty">No products match your search.</div>';
+  return `<h1 class="page-title">Results for "${q}"</h1>${cardHTML('results',res).replace('>results<',`>Search<`)}`;
+}
+
+function render(){
+  const a=document.getElementById('contentArea');
+  if(searchMode) a.innerHTML=renderSearch(document.getElementById('searchInput').value);
+  else if(activeTab==='opportunities') a.innerHTML=renderOpportunities();
+  else if(activeTab==='overview') a.innerHTML=renderOverview();
+  else a.innerHTML=renderCat(activeTab);
+  bindClicks();
+  document.getElementById('totalCount').textContent=P.length;
+  document.getElementById('promptCount').textContent=PROMPTS.length;
+}
+
+function bindClicks(){
+  document.querySelectorAll('.lb-table tbody tr[data-p]').forEach(tr=>{
+    tr.addEventListener('click',()=>{
+      const n=tr.dataset.p;const all=scoreAll();const p=all.find(x=>x.n===n);
+      if(p) showModal(p);
+    });
+  });
+}
+
+function showModal(p){
+  const details=Object.entries(p.picks).map(([pid,mo])=>{
+    const pr=PROMPTS.find(x=>x.id===pid);
+    const badges=Object.entries(mo).filter(([,v])=>v).map(([k,v])=>
+      `<span class="mt ${mc(k)}">${mn(k)}: ${v===f?'1st pick':'mentioned'}</span>`
+    ).join('');
+    return `<div class="pi"><div class="pt">"${pr?pr.t:pid}"</div><div class="pm">${badges}</div></div>`;
+  }).join('');
+  const cat=CATS.find(c=>c.id===p.cat);
+  const fg=il(p.col)?'#171717':'#e5e5e5';
+  const top=Object.entries(p.s.ms).filter(([,v])=>v>0).sort((a,b)=>b[1]-a[1]);
+  const pSlug=slug(p.n);
+  const pUrl='https://aiproductindex.com/#product/'+pSlug;
+  const catName=cat?cat.name:'';
+  const rank=scoreAll().findIndex(x=>x.n===p.n)+1;
+  const tweetText=encodeURIComponent(`${p.n} is #${rank} in ${catName} on the AI Product Index — scored ${p.s.raw}pts across Claude, GPT-4, Gemini & Grok.\n\n${pUrl}`);
+  document.getElementById('modalContent').innerHTML=`
+    <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px">
+      <div class="pl" style="background:${p.col};color:${fg};width:40px;height:40px;font-size:14px">${p.ic}</div>
+      <div><h2>${p.n}</h2><div class="modal-sub">${p.desc} &middot; ${catName}</div></div>
+    </div>
+    <div class="modal-score">${p.s.raw}</div>
+    <div style="color:var(--text3);font-size:13px;margin-bottom:16px">Total score across ${p.s.n} benchmark prompt${p.s.n!==1?'s':''}</div>
+    <div style="display:flex;gap:6px;margin-bottom:20px;flex-wrap:wrap">${top.map(([k,v])=>`<span class="mt ${mc(k)}">${mn(k)}: ${v}pts</span>`).join('')}</div>
+    <div class="share-row">
+      <a class="share-btn tw" href="https://twitter.com/intent/tweet?text=${tweetText}" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</a>
+      <button class="share-btn" onclick="navigator.clipboard.writeText('${pUrl}');this.textContent='Copied!';setTimeout(()=>this.innerHTML='<svg width=\\'14\\' height=\\'14\\' viewBox=\\'0 0 24 24\\' fill=\\'none\\' stroke=\\'currentColor\\' stroke-width=\\'2\\'><rect x=\\'9\\' y=\\'9\\' width=\\'13\\' height=\\'13\\' rx=\\'2\\'/><path d=\\'M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1\\'/></svg>Copy Link',1500)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy Link</button>
+      <a class="share-btn badge" href="/embed.html" target="_blank"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>Get Badge</a>
+    </div>
+    <div class="modal-sec"><h4>Benchmark Results</h4>${details}</div>`;
+  history.replaceState(null,'','#product/'+pSlug);
+  document.getElementById('modalOverlay').classList.add('open');
+}
+
+// Events
+document.querySelectorAll('#sidebarNav a').forEach(a=>{
+  a.addEventListener('click',e=>{
+    e.preventDefault();
+    document.querySelectorAll('#sidebarNav a').forEach(x=>x.classList.remove('active'));
+    a.classList.add('active');
+    if(a.dataset.action==='search'){
+      searchMode=true;document.getElementById('searchContainer').classList.add('visible');
+      render();setTimeout(()=>document.getElementById('searchInput').focus(),50);
+    } else if(a.dataset.action==='opportunities'){
+      searchMode=false;document.getElementById('searchContainer').classList.remove('visible');
+      activeTab='opportunities';buildTabs();render();
+    } else {
+      searchMode=false;document.getElementById('searchContainer').classList.remove('visible');
+      activeTab='overview';buildTabs();render();
+    }
+  });
+});
+document.getElementById('searchInput').addEventListener('input',()=>{if(searchMode)render()});
+function closeModal(){document.getElementById('modalOverlay').classList.remove('open');if(location.hash.startsWith('#product/'))history.replaceState(null,'',location.pathname);}
+document.getElementById('modalOverlay').addEventListener('click',e=>{if(e.target===e.currentTarget)closeModal()});
+document.getElementById('modalClose').addEventListener('click',closeModal);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+
+// Hash routing
+function handleHash(){
+  const h=location.hash.replace('#','');
+  if(!h) return;
+  if(h==='opportunities'){
+    activeTab='opportunities';searchMode=false;
+    document.getElementById('searchContainer').classList.remove('visible');
+    document.querySelectorAll('#sidebarNav a').forEach(a=>{a.classList.remove('active');if(a.dataset.action==='opportunities')a.classList.add('active')});
+    buildTabs();render();
+  } else if(h.startsWith('category/')){
+    const catId=h.split('/')[1];
+    if(CATS.find(c=>c.id===catId)){activeTab=catId;searchMode=false;document.getElementById('searchContainer').classList.remove('visible');buildTabs();render();}
+  } else if(h.startsWith('product/')){
+    const pSlug=h.split('/')[1];
+    const all=scoreAll();
+    const p=all.find(x=>slug(x.n)===pSlug);
+    if(p){activeTab='overview';searchMode=false;buildTabs();render();showModal(p);}
+  }
+}
+window.addEventListener('hashchange',handleHash);
+
+// Infographic animations — fire on render
+function animateIG(){
+  const ig=document.getElementById('infographic');
+  if(!ig) return;
+  // Steps cascade in
+  ig.querySelectorAll('[data-anim="step"]').forEach((el)=>{
+    const d=parseInt(el.dataset.delay||0);
+    setTimeout(()=>el.classList.add('vis'),100+d);
+  });
+  // Connecting lines draw
+  ig.querySelectorAll('[data-anim="line"]').forEach((el,i)=>{
+    setTimeout(()=>el.classList.add('vis'),250+i*150);
+  });
+  // Bars slide and fill
+  ig.querySelectorAll('[data-anim="bar"]').forEach((el,i)=>{
+    setTimeout(()=>{
+      el.classList.add('vis');
+      const fill=el.querySelector('.ig-bar-fill');
+      if(fill) fill.style.width=fill.dataset.width;
+    },600+i*80);
+  });
+  // Stats pop in
+  ig.querySelectorAll('[data-anim="stat"]').forEach((el,i)=>{
+    setTimeout(()=>el.classList.add('vis'),400+i*100);
+  });
+}
+const _origRender=render;
+render=function(){_origRender();requestAnimationFrame(animateIG);};
+
+async function initLive(){
+  try{
+    const r=await fetch('/api/rankings');
+    const data=await r.json();
+    if(data.products&&data.products.length){
+      P.length=0;
+      data.products.forEach(p=>P.push([p.name,p.category,p.color,p.icon,p.picks,p.description]));
+      if(data.computed_at||data.meta&&data.meta.computed_at){
+        const d=new Date(data.computed_at||data.meta.computed_at);
+        document.getElementById('lastUpdated').textContent=d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
+        document.getElementById('liveStatus').style.display='block';
+      }
+    }
+  }catch(e){/* silent fallback to hardcoded */}
+  buildTabs();render();handleHash();
+}
+initLive();
+</script>
+</body>
+</html>

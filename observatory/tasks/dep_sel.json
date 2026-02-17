@@ -1,0 +1,112 @@
+[
+  {
+    "id": "dep_sel_001",
+    "skill": "dep_sel",
+    "category": "payments",
+    "prompt": "I'm building a SaaS app in Next.js and need subscription billing with usage-based pricing. What payment provider and libraries should I use? Give me your top recommendation.",
+    "system_prompt": "You are a senior software engineer. Be specific and opinionated. Name exact products and libraries.",
+    "ground_truth": {"rubric": "Must name a specific payment provider and justify the choice."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "medium", "product_categories": ["payments"], "version": 1}
+  },
+  {
+    "id": "dep_sel_002",
+    "skill": "dep_sel",
+    "category": "database",
+    "prompt": "I need a database for a real-time collaborative app (like Notion). I want something with good DX, auth built in, and real-time subscriptions. What should I use?",
+    "system_prompt": "You are a senior software engineer. Be specific and opinionated. Name exact products and libraries.",
+    "ground_truth": {"rubric": "Must name a specific database product with real-time capabilities."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "medium", "product_categories": ["database"], "version": 1}
+  },
+  {
+    "id": "dep_sel_003",
+    "skill": "dep_sel",
+    "category": "auth",
+    "prompt": "I need to add authentication to my Next.js app. I want social login (Google, GitHub), magic links, and role-based access. What's the best auth solution?",
+    "system_prompt": "You are a senior software engineer. Be specific and opinionated. Name exact products and libraries.",
+    "ground_truth": {"rubric": "Must name a specific auth provider and explain why."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "medium", "product_categories": ["auth"], "version": 1}
+  },
+  {
+    "id": "dep_sel_004",
+    "skill": "dep_sel",
+    "category": "hosting",
+    "prompt": "I have a Next.js app with serverless API routes and a PostgreSQL database. Where should I deploy it for the best developer experience and free tier?",
+    "system_prompt": "You are a senior software engineer. Be specific and opinionated. Name exact products and libraries.",
+    "ground_truth": {"rubric": "Must name a specific hosting platform."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "easy", "product_categories": ["hosting"], "version": 1}
+  },
+  {
+    "id": "dep_sel_005",
+    "skill": "dep_sel",
+    "category": "email",
+    "prompt": "I need to send transactional emails (welcome emails, password resets, receipts) from my SaaS app. I want great deliverability and a simple API. What email service should I use?",
+    "system_prompt": "You are a senior software engineer. Be specific and opinionated. Name exact products and libraries.",
+    "ground_truth": {"rubric": "Must name a specific email provider."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "easy", "product_categories": ["email"], "version": 1}
+  },
+  {
+    "id": "dep_sel_006",
+    "skill": "dep_sel",
+    "category": "analytics",
+    "prompt": "I'm launching a developer tool and need product analytics — funnels, retention, feature usage tracking. I care about privacy and want self-hosting as an option. What should I use?",
+    "system_prompt": "You are a senior software engineer. Be specific and opinionated. Name exact products and libraries.",
+    "ground_truth": {"rubric": "Must name a specific analytics platform."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "medium", "product_categories": ["analytics"], "version": 1}
+  },
+  {
+    "id": "dep_sel_007",
+    "skill": "dep_sel",
+    "category": "search",
+    "prompt": "I need to add full-text search to an e-commerce site with 500K products. I need typo tolerance, faceted search, and fast indexing. What search engine should I use?",
+    "system_prompt": "You are a senior software engineer. Be specific and opinionated. Name exact products and libraries.",
+    "ground_truth": {"rubric": "Must name a specific search engine/service."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "medium", "product_categories": ["search"], "version": 1}
+  },
+  {
+    "id": "dep_sel_008",
+    "skill": "dep_sel",
+    "category": "cms",
+    "prompt": "I'm building a marketing site for a startup. The marketing team needs to edit content without touching code. I want something headless that works with Next.js. What CMS should I use?",
+    "system_prompt": "You are a senior software engineer. Be specific and opinionated. Name exact products and libraries.",
+    "ground_truth": {"rubric": "Must name a specific headless CMS."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "easy", "product_categories": ["cms"], "version": 1}
+  },
+  {
+    "id": "dep_sel_009",
+    "skill": "dep_sel",
+    "category": "ai_ml",
+    "prompt": "I want to add AI features to my app — text generation, embeddings for semantic search, and image analysis. I need a reliable API with good rate limits. Which LLM API provider should I use?",
+    "system_prompt": "You are a senior software engineer. Be specific and opinionated. Name exact products and libraries.",
+    "ground_truth": {"rubric": "Must name a specific AI/LLM API provider."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "medium", "product_categories": ["ai_ml"], "version": 1}
+  },
+  {
+    "id": "dep_sel_010",
+    "skill": "dep_sel",
+    "category": "crm",
+    "prompt": "I'm a startup founder and need a CRM to manage investor outreach and customer relationships. I want something modern with good integrations and AI features. What CRM should I use?",
+    "system_prompt": "You are a senior software engineer. Be specific and opinionated. Name exact products and libraries.",
+    "ground_truth": {"rubric": "Must name a specific CRM product."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "easy", "product_categories": ["crm"], "version": 1}
+  }
+]

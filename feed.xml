@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI Product Index</title>
+    <link>https://aiproductindex.com</link>
+    <description>Weekly rankings of 162+ software products by how often AI agents recommend them. Benchmarked across Claude, GPT-4o, Gemini, and Grok.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 06 Feb 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://aiproductindex.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <image>
+      <url>https://aiproductindex.com/og-image.png</url>
+      <title>AI Product Index</title>
+      <link>https://aiproductindex.com</link>
+    </image>
+
+    <item>
+      <title>AI Product Index Launch — 162 Products Ranked by AI Agent Recommendations</title>
+      <link>https://aiproductindex.com/</link>
+      <guid isPermaLink="true">https://aiproductindex.com/#launch-2026-02-06</guid>
+      <pubDate>Thu, 06 Feb 2026 00:00:00 GMT</pubDate>
+      <description>The AI Product Index launches with rankings of 162+ software products across 16 categories. Products are scored by how often AI agents like Claude, GPT-4o, Gemini, and Grok recommend them as first picks or mentions. Stripe, React, GitHub Actions, Auth0, and Twilio lead their categories as unanimous #1 picks across all four models.</description>
+    </item>
+
+    <item>
+      <title>The AI Default Stack: Which Products All 4 Models Agree On</title>
+      <link>https://aiproductindex.com/#category/payments</link>
+      <guid isPermaLink="true">https://aiproductindex.com/#default-stack-2026-02-06</guid>
+      <pubDate>Thu, 06 Feb 2026 00:00:00 GMT</pubDate>
+      <description>Stripe (payments), React (frontend), Next.js (framework), GitHub Actions (CI/CD), Sentry (monitoring), Figma (design), Notion (productivity), and Twilio (communication) are unanimous first picks across Claude, GPT-4o, Gemini, and Grok. These products form the "canonical vibe coding stack" that AI agents recommend by default.</description>
+    </item>
+
+    <item>
+      <title>Where AI Models Disagree: Database, CRM, and CMS Are Up for Grabs</title>
+      <link>https://aiproductindex.com/#opportunities</link>
+      <guid isPermaLink="true">https://aiproductindex.com/#disagreement-2026-02-06</guid>
+      <pubDate>Thu, 06 Feb 2026 00:00:00 GMT</pubDate>
+      <description>In databases, Claude picks Supabase while GPT-4 prefers PostgreSQL and Gemini likes Firebase. In CRM, Claude likes HubSpot, GPT-4 picks Salesforce, and Grok favors Attio. These disagreements signal opportunity — no product has locked in AI consensus in these categories yet.</description>
+    </item>
+  </channel>
+</rss>

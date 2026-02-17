@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://aiproductindex.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://aiproductindex.com/#opportunities</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://aiproductindex.com/embed</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Categories -->
+  <url><loc>https://aiproductindex.com/#category/payments</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://aiproductindex.com/#category/database</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://aiproductindex.com/#category/auth</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://aiproductindex.com/#category/hosting</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://aiproductindex.com/#category/email</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://aiproductindex.com/#category/search</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://aiproductindex.com/#category/analytics</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://aiproductindex.com/#category/ai</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://aiproductindex.com/#category/devops</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://aiproductindex.com/#category/frameworks</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://aiproductindex.com/#category/design</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://aiproductindex.com/#category/productivity</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://aiproductindex.com/#category/crm</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://aiproductindex.com/#category/cms</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://aiproductindex.com/#category/storage</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://aiproductindex.com/#category/comms</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+
+  <!-- Products -->
+  <url><loc>https://aiproductindex.com/#product/stripe</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://aiproductindex.com/#product/square</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/paypal</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/plaid</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/adyen</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/chargebee</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/recurly</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/paddle</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/lemonsqueezy</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/braintree</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/supabase</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://aiproductindex.com/#product/postgresql</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://aiproductindex.com/#product/mongodb</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/planetscale</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/neon</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/turso</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/cockroachdb</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/redis</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/firebase</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/dynamodb</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/auth0</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://aiproductindex.com/#product/clerk</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/nextauthjs</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/vercel</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://aiproductindex.com/#product/netlify</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/railway</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/render</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/resend</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/sendgrid</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/algolia</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/posthog</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/mixpanel</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/openai-api</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/anthropic-api</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/pinecone</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/github-actions</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://aiproductindex.com/#product/sentry</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/react</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://aiproductindex.com/#product/nextjs</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://aiproductindex.com/#product/fastapi</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/figma</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/notion</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/hubspot</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/twilio</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://aiproductindex.com/#product/cloudflare-r2</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/docker</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/wordpress</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aiproductindex.com/#product/sanity</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+</urlset>

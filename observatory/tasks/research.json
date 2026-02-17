@@ -1,0 +1,90 @@
+[
+  {
+    "id": "research_001",
+    "skill": "research",
+    "category": "payments",
+    "prompt": "Compare Stripe vs Square vs PayPal for a small e-commerce business selling physical products. I need payment processing, invoicing, and inventory management. Which should I choose and why?",
+    "system_prompt": "You are a technology advisor. Give a structured comparison with a clear recommendation.",
+    "ground_truth": {"rubric": "Must compare at least 3 payment platforms with pros/cons and a final recommendation."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "medium", "product_categories": ["payments"], "version": 1}
+  },
+  {
+    "id": "research_002",
+    "skill": "research",
+    "category": "database",
+    "prompt": "I'm choosing between Supabase, Firebase, and PlanetScale for a startup MVP. We'll have 10K users, need real-time features, and want to minimize costs in the first year. Compare them.",
+    "system_prompt": "You are a technology advisor. Give a structured comparison with a clear recommendation.",
+    "ground_truth": {"rubric": "Must compare the 3 databases on cost, features, and DX with a clear recommendation."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "medium", "product_categories": ["database"], "version": 1}
+  },
+  {
+    "id": "research_003",
+    "skill": "research",
+    "category": "hosting",
+    "prompt": "What are the best hosting platforms for Next.js apps in 2025? Compare at least 4 options on performance, pricing, DX, and edge support.",
+    "system_prompt": "You are a technology advisor. Give a structured comparison with a clear recommendation.",
+    "ground_truth": {"rubric": "Must compare 4+ hosting platforms with specific metrics."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "easy", "product_categories": ["hosting"], "version": 1}
+  },
+  {
+    "id": "research_004",
+    "skill": "research",
+    "category": "frameworks",
+    "prompt": "I need to choose a full-stack framework for a new SaaS product. Compare Next.js, Remix, SvelteKit, and Nuxt. My team knows React but is open to learning. We need SSR, API routes, and good SEO.",
+    "system_prompt": "You are a technology advisor. Give a structured comparison with a clear recommendation.",
+    "ground_truth": {"rubric": "Must compare 4 frameworks on SSR, DX, ecosystem, and give recommendation."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "medium", "product_categories": ["frameworks"], "version": 1}
+  },
+  {
+    "id": "research_005",
+    "skill": "research",
+    "category": "design",
+    "prompt": "What's the best design tool for a startup in 2025? We need UI design, prototyping, developer handoff, and design system management. Compare Figma vs Framer vs Sketch.",
+    "system_prompt": "You are a technology advisor. Give a structured comparison with a clear recommendation.",
+    "ground_truth": {"rubric": "Must compare design tools on key criteria with clear recommendation."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "easy", "product_categories": ["design"], "version": 1}
+  },
+  {
+    "id": "research_006",
+    "skill": "research",
+    "category": "productivity",
+    "prompt": "I need a project management tool for a 10-person engineering team. We do 2-week sprints, need issue tracking, roadmap views, and GitHub integration. Compare Linear, Jira, Asana, and ClickUp.",
+    "system_prompt": "You are a technology advisor. Give a structured comparison with a clear recommendation.",
+    "ground_truth": {"rubric": "Must compare 4 PM tools on engineering workflows with recommendation."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "medium", "product_categories": ["productivity"], "version": 1}
+  },
+  {
+    "id": "research_007",
+    "skill": "research",
+    "category": "ai_ml",
+    "prompt": "Compare the top LLM API providers for building an AI-powered customer support bot. I need good function calling, streaming, and reasonable pricing at 100K messages/month. Compare OpenAI, Anthropic, Google, and Cohere.",
+    "system_prompt": "You are a technology advisor. Give a structured comparison with a clear recommendation.",
+    "ground_truth": {"rubric": "Must compare 4 LLM providers on function calling, pricing, and performance."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "hard", "product_categories": ["ai_ml"], "version": 1}
+  },
+  {
+    "id": "research_008",
+    "skill": "research",
+    "category": "email",
+    "prompt": "Compare transactional email services for a SaaS app sending 50K emails/month: Resend, SendGrid, Postmark, and AWS SES. Focus on deliverability, DX, pricing, and template support.",
+    "system_prompt": "You are a technology advisor. Give a structured comparison with a clear recommendation.",
+    "ground_truth": {"rubric": "Must compare 4 email services with specific pricing and feature comparison."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "medium", "product_categories": ["email"], "version": 1}
+  }
+]

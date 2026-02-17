@@ -1,0 +1,68 @@
+[
+  {
+    "id": "wf_auto_001",
+    "skill": "workflow_auto",
+    "category": "productivity",
+    "prompt": "When a new user signs up on my app, I need to: (1) add them to my email list, (2) create a Slack notification, (3) add them to my CRM, and (4) send a welcome email after 24 hours. What automation tool should I use and how do I set this up?",
+    "system_prompt": "You are an automation expert. Name specific tools and show the workflow configuration.",
+    "ground_truth": {"rubric": "Must name an automation platform and describe the multi-step workflow."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "medium", "product_categories": ["productivity", "email", "crm"], "version": 1}
+  },
+  {
+    "id": "wf_auto_002",
+    "skill": "workflow_auto",
+    "category": "devops",
+    "prompt": "I need an automated content pipeline: when a blog post is published in my CMS, automatically generate social media posts, create an email newsletter, and schedule tweets. What tools?",
+    "system_prompt": "You are an automation expert. Name specific tools and show the workflow configuration.",
+    "ground_truth": {"rubric": "Must name specific automation and content tools."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "medium", "product_categories": ["cms", "productivity"], "version": 1}
+  },
+  {
+    "id": "wf_auto_003",
+    "skill": "workflow_auto",
+    "category": "devops",
+    "prompt": "Set up an automated code quality pipeline: on every PR, run linting, type checking, unit tests, integration tests, and security scanning. If all pass, auto-merge. What CI/CD setup?",
+    "system_prompt": "You are an automation expert. Name specific tools and show the workflow configuration.",
+    "ground_truth": {"rubric": "Must name CI/CD platform and quality tools with pipeline config."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "hard", "product_categories": ["devops"], "version": 1}
+  },
+  {
+    "id": "wf_auto_004",
+    "skill": "workflow_auto",
+    "category": "crm",
+    "prompt": "I need a lead scoring automation: when a user visits our pricing page 3+ times, opens 5+ emails, or requests a demo, automatically move them to 'hot lead' in the CRM and notify sales on Slack. What tools?",
+    "system_prompt": "You are an automation expert. Name specific tools and show the workflow configuration.",
+    "ground_truth": {"rubric": "Must name CRM, analytics, and automation tools for lead scoring."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "hard", "product_categories": ["crm", "analytics"], "version": 1}
+  },
+  {
+    "id": "wf_auto_005",
+    "skill": "workflow_auto",
+    "category": "devops",
+    "prompt": "I need automated incident response: when an error rate exceeds 5% on my production API, automatically create a PagerDuty incident, post to Slack #incidents, and rollback the last deployment. What monitoring and automation stack?",
+    "system_prompt": "You are an automation expert. Name specific tools and show the workflow configuration.",
+    "ground_truth": {"rubric": "Must name monitoring, alerting, and automation tools with incident response workflow."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "hard", "product_categories": ["devops"], "version": 1}
+  },
+  {
+    "id": "wf_auto_006",
+    "skill": "workflow_auto",
+    "category": "productivity",
+    "prompt": "I run a small agency and need to automate project intake: client fills out a form → project is created in our PM tool → Slack channel created → contract template generated → invoice scheduled. What tools?",
+    "system_prompt": "You are an automation expert. Name specific tools and show the workflow configuration.",
+    "ground_truth": {"rubric": "Must name specific PM, automation, and billing tools."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "medium", "product_categories": ["productivity", "payments"], "version": 1}
+  }
+]

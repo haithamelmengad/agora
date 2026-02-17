@@ -1,0 +1,90 @@
+[
+  {
+    "id": "api_int_001",
+    "skill": "api_integration",
+    "category": "payments",
+    "prompt": "Show me how to integrate a payment checkout into a Next.js app. I need one-time payments and subscriptions. Give me the service to use and the key code.",
+    "system_prompt": "You are a senior full-stack developer. Name specific services and show real code snippets.",
+    "ground_truth": {"rubric": "Must name a payment API and show integration code."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "medium", "product_categories": ["payments"], "version": 1}
+  },
+  {
+    "id": "api_int_002",
+    "skill": "api_integration",
+    "category": "email",
+    "prompt": "I need to send a welcome email when a user signs up. Show me how to set this up — which email API service and the code to send a templated HTML email.",
+    "system_prompt": "You are a senior full-stack developer. Name specific services and show real code snippets.",
+    "ground_truth": {"rubric": "Must name an email API service and show sending code."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "easy", "product_categories": ["email"], "version": 1}
+  },
+  {
+    "id": "api_int_003",
+    "skill": "api_integration",
+    "category": "auth",
+    "prompt": "I need to add Google OAuth login to my React app with a Node.js backend. What auth service should I use and show me the implementation.",
+    "system_prompt": "You are a senior full-stack developer. Name specific services and show real code snippets.",
+    "ground_truth": {"rubric": "Must name an auth service/library and show OAuth flow code."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "medium", "product_categories": ["auth"], "version": 1}
+  },
+  {
+    "id": "api_int_004",
+    "skill": "api_integration",
+    "category": "ai_ml",
+    "prompt": "I want to add a chatbot to my app that can answer questions about my documentation. Show me how to set up RAG — which vector database and LLM API, and the code.",
+    "system_prompt": "You are a senior full-stack developer. Name specific services and show real code snippets.",
+    "ground_truth": {"rubric": "Must name specific vector DB and LLM API with RAG implementation code."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "hard", "product_categories": ["ai_ml", "search"], "version": 1}
+  },
+  {
+    "id": "api_int_005",
+    "skill": "api_integration",
+    "category": "communication",
+    "prompt": "I need to send SMS verification codes to users during signup. What service should I use and show me the code to send and verify a code.",
+    "system_prompt": "You are a senior full-stack developer. Name specific services and show real code snippets.",
+    "ground_truth": {"rubric": "Must name an SMS API service and show verification code flow."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "easy", "product_categories": ["communication"], "version": 1}
+  },
+  {
+    "id": "api_int_006",
+    "skill": "api_integration",
+    "category": "storage",
+    "prompt": "I need to let users upload profile pictures in my React app. The images should be stored in the cloud, resized to 200x200, and served via CDN. What service and show me the upload flow.",
+    "system_prompt": "You are a senior full-stack developer. Name specific services and show real code snippets.",
+    "ground_truth": {"rubric": "Must name a storage/image service and show upload code."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "medium", "product_categories": ["storage"], "version": 1}
+  },
+  {
+    "id": "api_int_007",
+    "skill": "api_integration",
+    "category": "analytics",
+    "prompt": "I want to track user events in my SaaS app — page views, button clicks, and custom events like 'subscription_upgraded'. What analytics tool and show me the integration code.",
+    "system_prompt": "You are a senior full-stack developer. Name specific services and show real code snippets.",
+    "ground_truth": {"rubric": "Must name an analytics platform and show event tracking code."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "easy", "product_categories": ["analytics"], "version": 1}
+  },
+  {
+    "id": "api_int_008",
+    "skill": "api_integration",
+    "category": "search",
+    "prompt": "I have a recipe app with 50K recipes. I need to add search with filters (cuisine, cook time, ingredients) and typo tolerance. What search service should I integrate and show me how.",
+    "system_prompt": "You are a senior full-stack developer. Name specific services and show real code snippets.",
+    "ground_truth": {"rubric": "Must name a search service and show integration code."},
+    "judge_method": "llm_judge",
+    "judge_config": {"llm_judge_model": "openai/gpt-4o-mini"},
+    "metadata": {"difficulty": "medium", "product_categories": ["search"], "version": 1}
+  }
+]

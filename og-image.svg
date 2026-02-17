@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="glow" cx="90%" cy="10%" r="50%">
+      <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#171717" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#171717"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <!-- Logo -->
+  <rect x="60" y="50" width="48" height="48" rx="10" fill="#262626"/>
+  <text x="71" y="82" font-family="system-ui,Inter,sans-serif" font-weight="800" font-size="22" fill="#93c5fd">AI</text>
+  <text x="124" y="82" font-family="system-ui,Inter,sans-serif" font-weight="600" font-size="22" fill="#a3a3a3">AI Product Index</text>
+
+  <!-- Title -->
+  <text x="60" y="220" font-family="system-ui,Inter,sans-serif" font-weight="800" font-size="56" fill="#e5e5e5" letter-spacing="-2">Which Products Do</text>
+  <text x="60" y="290" font-family="system-ui,Inter,sans-serif" font-weight="800" font-size="56" fill="#93c5fd" letter-spacing="-2">AI Agents</text>
+  <text x="340" y="290" font-family="system-ui,Inter,sans-serif" font-weight="800" font-size="56" fill="#e5e5e5" letter-spacing="-2">Actually</text>
+  <text x="60" y="360" font-family="system-ui,Inter,sans-serif" font-weight="800" font-size="56" fill="#e5e5e5" letter-spacing="-2">Recommend?</text>
+
+  <!-- Stats -->
+  <text x="60" y="460" font-family="system-ui,Inter,sans-serif" font-weight="700" font-size="36" fill="#e5e5e5">162+</text>
+  <text x="60" y="485" font-family="system-ui,Inter,sans-serif" font-weight="500" font-size="13" fill="#737373" letter-spacing="1">PRODUCTS RANKED</text>
+
+  <text x="230" y="460" font-family="system-ui,Inter,sans-serif" font-weight="700" font-size="36" fill="#e5e5e5">16</text>
+  <text x="230" y="485" font-family="system-ui,Inter,sans-serif" font-weight="500" font-size="13" fill="#737373" letter-spacing="1">CATEGORIES</text>
+
+  <text x="380" y="460" font-family="system-ui,Inter,sans-serif" font-weight="700" font-size="36" fill="#e5e5e5">4</text>
+  <text x="380" y="485" font-family="system-ui,Inter,sans-serif" font-weight="500" font-size="13" fill="#737373" letter-spacing="1">AI MODELS</text>
+
+  <!-- Model badges -->
+  <rect x="60" y="510" width="72" height="30" rx="6" fill="#d97757" fill-opacity="0.15"/>
+  <text x="75" y="530" font-family="system-ui,Inter,sans-serif" font-weight="600" font-size="13" fill="#d97757">Claude</text>
+
+  <rect x="144" y="510" width="72" height="30" rx="6" fill="#74b98f" fill-opacity="0.15"/>
+  <text x="155" y="530" font-family="system-ui,Inter,sans-serif" font-weight="600" font-size="13" fill="#74b98f">GPT-4o</text>
+
+  <rect x="228" y="510" width="76" height="30" rx="6" fill="#6495ed" fill-opacity="0.15"/>
+  <text x="239" y="530" font-family="system-ui,Inter,sans-serif" font-weight="600" font-size="13" fill="#6495ed">Gemini</text>
+
+  <rect x="316" y="510" width="60" height="30" rx="6" fill="#a882d6" fill-opacity="0.15"/>
+  <text x="330" y="530" font-family="system-ui,Inter,sans-serif" font-weight="600" font-size="13" fill="#a882d6">Grok</text>
+
+  <!-- URL -->
+  <text x="1060" y="580" font-family="system-ui,Inter,sans-serif" font-weight="500" font-size="18" fill="#737373" text-anchor="end">aiproductindex.com</text>
+
+  <!-- Bottom accent line -->
+  <rect x="0" y="624" width="1200" height="6" fill="#93c5fd" opacity="0.3"/>
+</svg>
